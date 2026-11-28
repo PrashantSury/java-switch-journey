@@ -276,7 +276,7 @@ count[26]++;        // java.lang.ArrayIndexOutOfBoundsException: Index 26 out of
 
 | Time (IST) | What changed | Result |
 |---|---|---|
-| | | |
+| 10:00 PM | No student pushes or chat answers since the 7:57 PM evening review (tip `bfc8242`); last student code still `a7ba6d5` (27 Nov, 9:33 PM IST). | Nothing new to verify; records unchanged (Asteroid redo 0/28, LargestRect redo 0/36, Task 1.1 🟡 day 5). **Tomorrow's first task (Sun 29):** 🔁 `AsteroidCollisionRedoNov17` cold on a 25-min timer, push even if red. |
 
 <details><summary>🧹 Coach notes (state, housekeeping)</summary>
 
