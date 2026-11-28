@@ -245,13 +245,32 @@ count[26]++;        // java.lang.ArrayIndexOutOfBoundsException: Index 26 out of
 
 | Track | Score /10 | Evidence |
 |---|---|---|
-| 🧩 DSA | | |
-| 🏦 Banking | | |
-| 🐞 Buggy | | |
+| 🧩 DSA | — (unscored) | No student commits today (only the 4 Lumi morning commits, 6:12 AM IST) and no chat answers on record: `AsteroidCollisionRedoNov17` 0/28, Q1-Q2, Q7 open; last score 8 (27 Nov) |
+| 🏦 Banking | — (unscored) | Still only `V1` in `db/migration`; `AuthSchemaIT` 0/2 stubs; `verify -DskipITs` ✅, **integration tests not run** (no Docker on the review box); Q4-Q5 open |
+| 🐞 Buggy | — (unscored) | Sat slot = write-ups Q6-Q7, neither answered; no round today; last score 8 (27 Nov) |
 
 | Tonight (in order) | Tomorrow |
 |---|---|
-| 1. ... | ... |
+| 1. 🔁 `AsteroidCollisionRedoNov17` cold, 25-min timer: pattern line + time/space with a **because** + 3-5 pseudocode lines, then Java; push even if red · 2. 🧩 Q1-Q2 (cold-recall pack, only after the push) · 3. 🐞 Q6-Q7 in chat (~10 min) · (🏦 Task 1.1 step 1-2 and `Day04LargestRectangleRedoNov28` only if energy is left) | Sun 29 (weekend, no new problem): 🔁 Asteroid (if still red) + `Day04LargestRectangleRedoNov28` cold · 🏦 Task 1.1 V2 + `AuthSchemaIT` (day 6, 4-step order) · any of Q1-Q7 still open. Day01 + Day00 redos move to Mon 30 |
+
+<details><summary>📋 Review details (28 Nov, ~8 PM IST)</summary>
+
+- **Today's commits (IST):** `fb42d6a`, `b5dcec7`, `1270a12`, `5fb734a` (all 6:12 AM, Day 37 morning session by Lumi). Last student code `a7ba6d5` (27 Nov 9:33 PM). No chat answers on record for Q1-Q7.
+- **Fresh clone at `5fb734a`, JDK 21.0.13:** `mvn test` ✅ **807 run, 0 failures** (green, no break). `mvn test -Popen` ❌ 64 run / 64 red = `AsteroidCollisionRedoNov17` 0/28 · `Day04LargestRectangleRedoNov28` 0/36. Nothing passed → `open-stubs.txt`, PROBLEMS.md unchanged.
+- **Banking:** no Docker → `mvn -f banking-app/pom.xml verify -DskipITs` ✅ BUILD SUCCESS; **integration tests not run**. No new code to review; TASKS.md unchanged (1.1 🟡).
+- **Topics:** 🟢 Strong: Stack patterns (originals all green), anagram key design, Flyway/unique-index concepts (Q4-Q7, 27 Nov). 🟡 Moderate: frequency counting, spec guards, loop index vs string position (Q6 open). 🔴 Weak: cold recall (Asteroid redo due since 1 Nov, still 0/28). ⬜ Pending: both redos, Task 1.1 code, Q1-Q7. ⛔ Blocked: none.
+- **Redos:** none attempted; no ladder step changed (the 10 PM check moves the queue if still missed). No cosmetic fixes, no new mistakes logged (no new work).
+
+</details>
+
+<details><summary>🔴 Weak pack: cold recall (compact, reuses today's items)</summary>
+
+- **Note:** a redo tests the *pattern*, not the file. Blank file, original closed, pattern line first; a red cold push is useful data, a copied green one is zero signal.
+- **Conceptual:** Q1 (3 size cases when a left-mover meets a right-moving top).
+- **Implementation:** `AsteroidCollisionRedoNov17` cold, 25 min, push even if red (no new file).
+- **Debugging:** the planted-bug snippet in item 1 (open only after the push) → failing input, expected vs actual, one-line fix.
+
+</details>
 
 ## 🌒 End of day (filled by the 10 PM check)
 

@@ -1,10 +1,10 @@
 # 📈 Progress
 
-Last updated: Sat 28 Nov 2026 (Day 37, morning session)
+Last updated: Sat 28 Nov 2026 (Day 37, evening review)
 
 ## 🧩 DSA
 
-**Verified: 11 of 45–50** by mid-Jan 2027 (re-checked 28 Nov morning, fresh clone at `477401a`: `mvn test` 807/807 green; `-Popen` 64 run / 64 red, the two redo stubs) · details per problem in [PROBLEMS.md](PROBLEMS.md)
+**Verified: 11 of 45–50** by mid-Jan 2027 (re-checked 28 Nov evening, fresh clone at `5fb734a`: `mvn test` 807/807 green; `-Popen` 64 run / 64 red, the two redo stubs; no student commits today) · details per problem in [PROBLEMS.md](PROBLEMS.md)
 
 | Problem | Pattern | Status | Tests | Solved | Notes |
 |---|---|---|---|---|---|
@@ -93,13 +93,13 @@ Missed today → Sun 29 = Asteroid + Day04, every later row moves one day.
 
 | Date | DSA | Buggy | Banking |
 |---|---|---|---|
-| Sat 21 Nov | — | 5 | — |
 | Sun 22 Nov | — | — | — |
 | Mon 23 Nov | 6 | — | — |
 | Tue 24 Nov | — | — | — |
 | Wed 25 Nov | — | — | — |
 | Thu 26 Nov | — | — | — |
 | Fri 27 Nov | 8 | 8 | — |
+| Sat 28 Nov | — | — | — |
 
 ## 📦 History
 
