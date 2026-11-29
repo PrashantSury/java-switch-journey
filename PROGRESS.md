@@ -1,6 +1,6 @@
 # 📈 Progress
 
-Last updated: Sun 29 Nov 2026 (Day 38, evening review)
+Last updated: Sun 29 Nov 2026 (Day 38, 10 PM check)
 
 ## 🧩 DSA
 
@@ -21,7 +21,7 @@ Last updated: Sun 29 Nov 2026 (Day 38, evening review)
 | TwoSum | Arrays & Hashing | ✅ | 19/19 | 23 Nov | skeleton 🔶 |
 | GroupAnagrams | Arrays & Hashing | ✅ | 22/22 | 27 Nov | day 4, full skeleton 🔶; a-z IAE guard `a7ba6d5` |
 
-**Open now:** no open DSA problem; next new one (A&H 5 of 9) Mon 30 Nov · Sun 29: carried cold-recall pack + Asteroid 0/28 and LargestRect 0/36 cold redos · [day38.md](tasks/day38.md)
+**Open now:** no open DSA problem; Mon 30 Nov: next new one (A&H 5 of 9) + Asteroid 0/28 and LargestRect 0/36 cold redos (missed Sat and Sun) · cold-recall pack still open · [day38.md](tasks/day38.md)
 
 **Weak spots**
 - 🔴 Cold recall: redos copied (ScoreOf, RemoveK 16 Nov; CarFleet 27 Nov) or skipped (Asteroid, due since 1 Nov) · pack in [day38.md item 1](tasks/day38.md#1--cold-recall-pack-carried-weekend-review-15-min)
@@ -40,7 +40,7 @@ Last updated: Sun 29 Nov 2026 (Day 38, evening review)
 | Day05 | decode string | ✅ 25/25 | 7 | 19 Nov |
 | Day06 | first unique code | ✅ 20/20 | 8 | 27 Nov; last loop bound was `26`; Q10 🔶 |
 
-**Open now:** none (Sun: write-ups Q6-Q7 carried in [day38.md](tasks/day38.md)). `Buggy07` unblocked, planned Tue 1 Dec.
+**Open now:** none (write-ups Q6-Q7 still open from [day38.md](tasks/day38.md)). `Buggy07` unblocked, planned Tue 1 Dec.
 
 **Weak spots**
 - Loop index vs string position (Day06 code fixed 27 Nov; Q10 still 🔶 at 9:34 PM: said AIOOBE, it is `StringIndexOutOfBoundsException`; missed the silent wrong answer on 30 chars) · logged in [mistakes/dsa.md](revision/mistakes/dsa.md)
@@ -65,7 +65,7 @@ Run `mvn -f banking-app/pom.xml verify` (Docker running)
 | 9 Statements / Reports | scheduled jobs, batch reads | ⬜ | | |
 | 10 Audit / Compliance | append-only audit, trigger, `REVOKE` | ⬜ | | |
 
-**Open now:** Task 1.1 V2 auth tables + `AuthSchemaIT` (0/2), day 6 Sun 29: only steps 1-2 (`users` + test 2), then push · [day38.md](tasks/day38.md)
+**Open now:** Task 1.1 V2 auth tables + `AuthSchemaIT` (0/2), day 7 Mon 30: steps 1-2 (`users` + test 2), then steps 3-4 · [day38.md](tasks/day38.md)
 
 **Weak spots** (from Spring history)
 - HTTP semantics: status codes, idempotency, PUT vs PATCH
@@ -81,13 +81,13 @@ Next due (cold, max 2 a day) · full calendar: [redo-schedule.md](revision/redo-
 
 | Date | Redo 1 | Redo 2 |
 |---|---|---|
-| Sun 29 Nov | AsteroidCollision (+1, ⏰ due 1 Nov) 0/28, cold in `AsteroidCollisionRedoNov17` | Day04LargestRectangle (+1) 0/36, cold in `Day04LargestRectangleRedoNov28` |
-| Mon 30 Nov | Day01ArrayStack (+7) | Day00BuggyExample (+1) |
-| Tue 1 Dec | Day02RpnEvaluator (+3) | DailyTemperatures (+1) |
-| Wed 2 Dec | ValidParentheses (+3) | MinStack (+3) |
-| Thu 3 Dec | RemoveKAdjacentDuplicates (+1 repeat, new blank stub) | ScoreOfParentheses (+1 repeat, new blank stub) |
+| Mon 30 Nov | AsteroidCollision (+1, ⏰ due 1 Nov) 0/28, cold in `AsteroidCollisionRedoNov17` | Day04LargestRectangle (+1) 0/36, cold in `Day04LargestRectangleRedoNov28` |
+| Tue 1 Dec | Day01ArrayStack (+7) | Day00BuggyExample (+1) |
+| Wed 2 Dec | Day02RpnEvaluator (+3) | DailyTemperatures (+1) |
+| Thu 3 Dec | ValidParentheses (+3) | MinStack (+3) |
+| Fri 4 Dec | RemoveKAdjacentDuplicates (+1 repeat, new blank stub) | ScoreOfParentheses (+1 repeat, new blank stub) |
 
-Sat 28 pair missed (not failed) → moved to Sun 29, every later row one day later. Missed today → Mon 30 = Asteroid + Day04.
+Sun 29 pair missed (not failed) → moved to Mon 30, every later row one day later; last graduation Wed 3 Feb 2027 if every redo is clean.
 
 ## 📈 Scores (last 7 days)
 

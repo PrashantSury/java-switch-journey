@@ -707,49 +707,40 @@ pie title Tracked items (1 Nov 2026)
 ### 🔮 Plan projection (3 h a day)
 
 > [!WARNING]
-> **Estimate, not a promise.** Built only from this file, the [redo schedule](../revision/redo-schedule.md) and the `tasks/` files, at 2 h morning + 1 h evening a day. **Refreshed every Sunday by the 10 PM check** (this one: Sun 22 Nov 2026, 10 PM, W5 D31, from data through 22 Nov; next: Sun 29 Nov). Weeks count from 23 Oct: W1 = 23-29 Oct, W2 = 30 Oct-5 Nov, W3 = 6-12 Nov, W4 = 13-19 Nov, W5 = 20-26 Nov, W6 = 27 Nov-3 Dec, W8 = 11-17 Dec, W11 = 1-7 Jan 2027, W12 = 8-14 Jan, W16 = 5-11 Feb 2027.
+> **Estimate, not a promise.** Built only from this file, PROGRESS.md, [PROBLEMS.md](../PROBLEMS.md), [banking-app/TASKS.md](../banking-app/TASKS.md), the [redo schedule](../revision/redo-schedule.md) and the `tasks/` files. **Refreshed every Sunday by the 10 PM check** (this one: Sun 29 Nov 2026, 10 PM, W6 D38, from data through 29 Nov; next: Sun 6 Dec). Tracks from 24 Nov: 🧩 DSA, 🏦 Banking (`banking-app/`), 🐞 Buggy, 🔁 redos; `spring-boot-labs` paused at Ch 3, so it is no longer projected. Weeks count from 23 Oct: W5 = 20-26 Nov, W6 = 27 Nov-3 Dec, W7 = 4-10 Dec, W12 = 8-14 Jan 2027, W16 = 5-11 Feb 2027.
 
-#### 📊 Verified per week (measured, 23 Oct-22 Nov, 31 days)
+#### 📊 Verified per week (measured, 23 Oct-29 Nov, 38 days)
 
-| Week | Dates | 🧩 DSA | 🐞 Buggy | 🌱 Spring | 🏦 Banking | Total | 🔁 Cold redos (separate) |
+| Week | Dates | 🧩 DSA | 🐞 Buggy | 🌱 Spring (labs) | 🏦 Banking | Total | 🔁 Clean cold redos |
 |---|---|---|---|---|---|---|---|
-| W1 | 23-29 Oct | 4 | 3 | 1 | 1 | 9 | 1 |
-| W2 | 30 Oct-5 Nov | 2 (`AsteroidCollision`, `CarFleet`) | 1 (`Day04LargestRectangle`) | 3 (Part B1, Day 04 Q&A, Part B2) | 0 | 6 | 3 |
-| W3 | 6-12 Nov | 1 (`DailyTemperatures`) | 1 (`Day00BuggyExample`) | 0 (labs Ch 1 tasks 19/19 on 12 Nov; chapter closed in W4) | 0 | 2 | 2 |
-| W4 | 13-19 Nov | 3 (`GenerateParentheses`, `ContainsDuplicate`, `ValidAnagram`) | 1 (`Day05DecodeString`) | 1 (labs Chapter 1 closed 15 Nov) | 0 | 5 | 1 (`Day03NextGreaterIndexRedoNov17`; 2 more were copied, 🔶) |
-| W5 (3 of 7 days) | 20-22 Nov | 0 | 0 | 1 (labs Chapter 2 closed 21 Nov: 19/19 + answer 7/10) | 0 | 1 | 0 |
-| **Total** | 31 days | **10** | **6** | **6** | **1** | **23** | **7** |
-| Pace per week (total × 7 / 31) | | 2.3 | 1.4 | 1.4 | 0.2 | 5.2 | 1.6 |
+| W1-W4 | 23 Oct-19 Nov | 10 | 6 | 5 | 1 | 22 | 7 |
+| W5 | 20-26 Nov | 1 (`TwoSum`) | 0 | 1 (labs Ch 2 closed 21 Nov) | 0 | 2 | 0 |
+| W6 (3 of 7 days) | 27-29 Nov | 1 (`GroupAnagrams`) | 1 (`Day06FirstUniqueCode`) | paused | 0 (Task 1.1 🟡 day 6) | 2 | 0 (`CarFleetRedoNov20` copied, 🔶) |
+| **Total** | 38 days | **12** | **7** | **6** | **1** | **26** | **7** |
+| Pace per week (total × 7 / 38) | | 2.2 | 1.3 | — | 0.2 | 4.8 | 1.3 |
 
 > [!NOTE]
-> Measured pace is about flat (5.3 → **5.2** a week), but it is uneven: W4 had student commits most days (5 verified), while 20-22 Nov landed only the Ch 2 answer and `Day06` at 16/20. Labs Ch 3 code is 15/15 but the chapter is not counted until its interview answer reaches 7. `TwoSum` (0/19) and `Day06` (16/20) are open and not counted.
+> Pace fell from 5.2 to **4.8** a week. The last 2 days (28-29 Nov) had no student commits; the last 7 days had student code on 2 days (23 and 27 Nov). DSA count toward the goal is **11** (PROGRESS.md); the 12 above includes `GenerateParentheses`, counted by week of solve.
 
 #### 🧮 What remains
 
 | Section | Done | Left | Detail |
 |---|---|---|---|
-| 🧩 NeetCode 150 | 10 (all 7 Stack + Contains Duplicate, Valid Anagram, Two Sum) | **140** | Arrays & Hashing 3 of 9 (`GroupAnagrams` open, 0/22, 24 Nov) |
-| 🧩 Goal: 45-50 by mid-Jan 2027 | 10 | **35-40** | needs about **5 a week** for the 7.6 weeks to 14 Jan; measured 2.3 |
-| 🐞 Buggy rounds | 6 | **2 a week planned** (Tue, Fri) | `Day06` open at 16/20; rounds follow the DSA pattern, so there is no fixed list |
-| 🌱 `spring-boot-labs` | 2 of 41 chapters ✅ | **39 chapters** | Ch 3 code 15/15, interview re-answer owed; Ch 4 waits for it |
-| 🏦 Banking | milestone 0 | **10 modules, parked** | not projected while the Spring slot is `spring-boot-labs` |
-| 🔁 Redos | 7 clean cold passes | **69** until all 14 graduate | 14 in 23-29 Nov (cap-bound, about 5.8 h of the 7 h evening budget at ~25 min each); 16 in November; last graduation Sat 30 Jan 2027 if every pass is clean |
+| 🧩 Goal: 45-50 by mid-Jan 2027 | 11 | **34-39** | needs about **5.3-6.1 a week** for the 6.4 weeks from 30 Nov to 14 Jan; measured 2.2 |
+| 🐞 Buggy rounds | 7 | **2 a week planned** (Tue, Fri) | `Buggy07` planned Tue 1 Dec |
+| 🏦 Banking | Module 0 ✅ · Module 1 **0 of 8** tasks | **8 tasks in Module 1, then 9 modules** | Task 1.1 open 6 days (24-29 Nov) with no V2 code pushed; no measured task pace yet |
+| 🔁 Redos | 7 clean cold passes (none since 19 Nov) | **74** until all 18 graduate | 18 in 30 Nov-8 Dec (2 a day, ~25 min each); Asteroid due since 1 Nov; last graduation Wed 3 Feb 2027 if every pass is clean |
 
 #### 🎯 Estimated finish
 
-| Section | Pace (best / slow, per week) | Finish week (range) | Dates |
+| Section | Pace (best / slow, per week) | Estimate | Note |
 |---|---|---|---|
-| 🧩 NeetCode by mid-Jan (W12) | 2.9 / 1.15 | **about 18-31 of 150** by 14 Jan | the 45-50 goal needs the planned 5 a week; at the measured pace it lands about Mar 2027 |
-| 🧩 Full NeetCode 150 (141 left) | 2.9 / 1.15 | **not inside the 12 weeks** | best case about Oct 2027 |
-| 🌱 `spring-boot-labs`, 39 chapters (39 slots best, 78 slow) | 7 slots a week | **W11-W16** | about 1 Jan-9 Feb 2027 |
-| ⭐ **Overall** (everything except the full NeetCode 150 and the parked banking modules) | set by `spring-boot-labs` | **W11-W16** | about 1 Jan-9 Feb 2027 · the 12-week target (W12, 14 Jan) is met only if a chapter averages **about 1.3 Spring slots or less** from Mon 23 Nov |
+| 🧩 NeetCode by mid-Jan (W12) | 2.75 / 1.1 | **about 18-29 of 150** by 14 Jan | the 45-50 goal needs the planned 5 a week from Mon 30 Nov |
+| 🏦 Banking Module 1 (8 tasks) | assumed 2-4 tasks a week once Task 1.1 closes | **mid-Dec to early Jan** | guess only: 0 tasks closed so far |
+| 🔁 Redo ladder | 2 a day | **Wed 3 Feb 2027** | moves later with every missed day |
 
 > [!IMPORTANT]
-> **Assumptions**
-> - Pace is the measured 31-day average (23 verified items), counted from Mon 23 Nov. Best = measured × 1.25; slow for DSA and buggy = half the measured pace; slow for Spring doubles the effort.
-> - A labs chapter is still a guess of **1 Spring slot best, 2 slow**. Measured: Ch 1 took 6-15 Nov, Ch 2 15-21 Nov (about 1 chapter a week); at that rate the 39 chapters take most of 2027, so steady mornings matter more than speed.
-> - Redos are separate and use the evening hour; every redo assumed clean, no missed days, 7 days a week. A conceptual miss resets to day 1 and adds load.
-> - **Versus the 15 Nov projection (overall W10-W15):** both ends moved one week later (**W11-W16**) because 20-22 Nov closed only one Spring item and no DSA; the redo queue's last graduation moved from Fri 15 Jan to **Sat 30 Jan 2027** (two new problems joined, and 17-22 Nov slots were missed).
+> **Assumptions:** measured 38-day averages from Mon 30 Nov; best = measured × 1.25, slow = half. Banking is not projected past Module 1 until a task closes. **Versus 22 Nov:** NeetCode by mid-Jan was 18-31, now **18-29**; the redo ladder's last graduation moved from Sat 30 Jan to **Wed 3 Feb** (4 new problems joined and 23-29 Nov slots were missed); the labs-based overall W11-W16 is retired with labs paused.
 
 ### 🗄️ Archive
 > [!NOTE]
@@ -784,3 +775,4 @@ pie title Tracked items (1 Nov 2026)
 | 28 Nov 2026 | W6 D37 | 🌙 Evening review (~8:00 PM IST): 🧩 DSA, 🏦 Banking, 🐞 Buggy **unscored** (no student work today) | No student commits after `a7ba6d5`, no chat answers on record; suite 807/807 green; `-Popen` 64/64 red (both redo stubs). Cold recall stays 🔴 Weak (compact pack in day37 evening). Tonight: Asteroid cold redo → Q1-Q2 → Q6-Q7. No ladder change (10 PM check shifts if missed) · [day37.md](../tasks/day37.md) |
 | 29 Nov 2026 | W6 D38 | 🌅 Day 38 morning session (Sunday: no new problem, no buggy round): carried 🔴 cold-recall pack (Q1-Q2), Banking Task 1.1 (🟡, day 6, cut to steps 1-2 with a plain-English skeleton), write-ups Q6-Q7; redos Asteroid (0/28) + LargestRect (0/36), both carried from Sat | No student commits after `a7ba6d5` (tip `e5b2b60`); Sat redo pair missed (not failed) → today, every later slot one day later in `redo-schedule.md`. Both contracts re-verified against references (not pushed): 28/28, 36/36. `tasks/day33.md` → `archive/tasks/`. Plan in [day38.md](../tasks/day38.md) |
 | 29 Nov 2026 | W6 D38 | 🌙 Evening review (~8:00 PM IST): 🧩 DSA, 🏦 Banking, 🐞 Buggy **unscored** (no student work today) | No student commits after `a7ba6d5`, no chat answers on record; suite 807/807 green; `-Popen` 64/64 red (both redo stubs); banking ITs not run (no Docker). Cold recall stays 🔴 Weak (compact pack in day38 evening). Tonight: Asteroid cold redo → Q1-Q2 → Task 1.1 steps 1-2 → Q6-Q7. No redo graded, no ladder change (10 PM check shifts if missed) · [day38.md](../tasks/day38.md) |
+| 29 Nov 2026 | W6 D38 | 🌒 10 PM check: no student activity after the evening review; 📈 Sunday plan projection refreshed | No commits after `a7d1c40` (last student code `a7ba6d5`, 27 Nov), no chat answers; suites stand (807/807 green, `-Popen` 64/64 red). Asteroid + LargestRect missed → Mon 30 Nov, queue moved one slot, projected calendar shifted three days, last graduation Wed 3 Feb 2027. **Plan:** 11 of 45-50 DSA verified, measured 2.2 a week → about 18-29 by mid-Jan (goal needs ~5.5 a week); banking Module 1 0 of 8 tasks; 74 redos left. First task Mon 30: Asteroid cold redo. Pending: 10 (2 redos, Task 1.1, Q1-Q7) · [day38.md end of day](../tasks/day38.md#-end-of-day-filled-by-the-10-pm-check) |

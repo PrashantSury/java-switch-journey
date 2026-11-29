@@ -97,59 +97,60 @@
 | **Thu 26 Nov** | ❌ `AsteroidCollision` (+1, late) not attempted (0/28) → Fri 27 Nov | ❌ `CarFleet` (+1, late) not attempted (0/37) → Fri 27 Nov | Evening review: no student commits on 26 Nov; missed, not failed, so no gap changed and the queue moved one slot (a push before the 10 PM check still counts) |
 | **Fri 27 Nov** | ❌ `AsteroidCollision` (+1, late) not attempted (0/28; comments went into the original) → Sat 28 Nov | 🔶 `CarFleetRedoNov20` **37/37** (`663077f`) but **not cold** (copy) → same gap +1, new blank stub, queued Sun 6 Dec | 10 PM check: only student commit after the review was `a7ba6d5` (GroupAnagrams guard); Asteroid missed, not failed, so no gap changed and the queue moved one slot |
 | **Sat 28 Nov** | ❌ `AsteroidCollision` (+1, late) not attempted (0/28) → Sun 29 Nov | ❌ `Day04LargestRectangle` (+1, late) not attempted (0/36) → Sun 29 Nov | No student commits on 28 Nov; the 10 PM check left the queue as is, so the shift was made at the Day 38 morning session (missed, not failed: no gap changed) |
-| Sun 29 Nov | `AsteroidCollision` (+1, late) | `Day04LargestRectangle` (+1, late) | Due 1 Nov and 6 Nov; same blank stubs (`...RedoNov17`, `...RedoNov28`) |
-| Mon 30 Nov | `Day01ArrayStack` (+7, late) | `Day00BuggyExample` (+1, late) | Due 7 Nov |
-| Tue 1 Dec | `Day02RpnEvaluator` (+3, late) | `DailyTemperatures` (+1, late) | Due 8 Nov and 13 Nov |
-| Wed 2 Dec | `ValidParentheses` (+3, late) | `MinStack` (+3, late) | Due 15 Nov |
-| Thu 3 Dec | `RemoveKAdjacentDuplicates` (+1 repeat, late) | `ScoreOfParentheses` (+1 repeat, late) | Due 17 Nov (RemoveK first: logged conceptual mistake); stubs keep the planned `...RedoNov23` names |
-| Fri 4 Dec | `GenerateParentheses` (+1, late) | `ValidAnagram` (+1, late) | Due 18 Nov and 20 Nov |
-| Sat 5 Dec | `ContainsDuplicate` (+1, late) | `Day03NextGreaterIndex` (+3, late) | Due 20 Nov and 22 Nov |
-| Sun 6 Dec | `TwoSum` (+1, late) | `Day06FirstUniqueCode` (+1, late) | Due 24 Nov and 28 Nov |
-| Mon 7 Dec | `CarFleet` (+1 repeat, late) | `GroupAnagrams` (+1, late) | Both due 28 Nov (CarFleet first, older problem) |
+| **Sun 29 Nov** | ❌ `AsteroidCollision` (+1, late) not attempted (0/28) → Mon 30 Nov | ❌ `Day04LargestRectangle` (+1, late) not attempted (0/36) → Mon 30 Nov | 10 PM check: no student commits on 29 Nov (tip `a7d1c40`, the evening review); missed, not failed, so no gap changed and the queue moved one slot |
+| Mon 30 Nov | `AsteroidCollision` (+1, late) | `Day04LargestRectangle` (+1, late) | Due 1 Nov and 6 Nov; same blank stubs (`...RedoNov17`, `...RedoNov28`) |
+| Tue 1 Dec | `Day01ArrayStack` (+7, late) | `Day00BuggyExample` (+1, late) | Due 7 Nov |
+| Wed 2 Dec | `Day02RpnEvaluator` (+3, late) | `DailyTemperatures` (+1, late) | Due 8 Nov and 13 Nov |
+| Thu 3 Dec | `ValidParentheses` (+3, late) | `MinStack` (+3, late) | Due 15 Nov |
+| Fri 4 Dec | `RemoveKAdjacentDuplicates` (+1 repeat, late) | `ScoreOfParentheses` (+1 repeat, late) | Due 17 Nov (RemoveK first: logged conceptual mistake); stubs keep the planned `...RedoNov23` names |
+| Sat 5 Dec | `GenerateParentheses` (+1, late) | `ValidAnagram` (+1, late) | Due 18 Nov and 20 Nov |
+| Sun 6 Dec | `ContainsDuplicate` (+1, late) | `Day03NextGreaterIndex` (+3, late) | Due 20 Nov and 22 Nov |
+| Mon 7 Dec | `TwoSum` (+1, late) | `Day06FirstUniqueCode` (+1, late) | Due 24 Nov and 28 Nov |
+| Tue 8 Dec | `CarFleet` (+1 repeat, late) | `GroupAnagrams` (+1, late) | Both due 28 Nov (CarFleet first, older problem) |
 
 > [!WARNING]
 > Everything after the first redo of each problem is a **projection that assumes every redo is a clean pass**. A 🔶 repeats the gap and a ❌ resets to day 1, and the queue rule moves the rest.
 
-## 🔭 Projected calendar after 5 Dec
+## 🔭 Projected calendar after 8 Dec
 > [!NOTE]
-> Rebuilt at the **25 Nov evening review** after the 23, 24 and 25 Nov misses (same rules; every pass assumed clean). **26 Nov evening review:** the Thu 26 Nov pair was missed too, so every date below moved one day: 74 redos from 27 Nov, last graduation **Sun 31 Jan 2027**.
+> Rebuilt at the **25 Nov evening review** after the 23, 24 and 25 Nov misses (same rules; every pass assumed clean). **26 Nov evening review:** the Thu 26 Nov pair was missed too, so every date below moved one day: 74 redos from 27 Nov, last graduation **Sun 31 Jan 2027**. **29 Nov 10 PM check:** the 27, 28 and 29 Nov slots were missed or re-queued, so every date below moved **three days** (a uniform shift, same order; the table above now runs to Tue 8 Dec): 18 redos 30 Nov-8 Dec plus 56 below = **74 redos** from 30 Nov, last graduation **Wed 3 Feb 2027**. Later steps for `CarFleet` (repeat), `Day06FirstUniqueCode` and `GroupAnagrams` are added when their next redo is graded.
 
 | Date | Redo 1 | Redo 2 |
 |---|---|---|
-| Sun 6 Dec | `Day04LargestRectangle` (+3, late) | `Day00BuggyExample` (+3, late) |
-| Mon 7 Dec | `DailyTemperatures` (+3, late) | `RemoveKAdjacentDuplicates` (+3, late) |
-| Tue 8 Dec | `ScoreOfParentheses` (+3, late) | `GenerateParentheses` (+3, late) |
-| Wed 9 Dec | `ValidAnagram` (+3, late) | `Day02RpnEvaluator` (+7, late) |
-| Thu 10 Dec | `ContainsDuplicate` (+3, late) | `ValidParentheses` (+7, late) |
-| Fri 11 Dec | `TwoSum` (+3, late) | `MinStack` (+7, late) |
-| Sat 12 Dec | `Day03NextGreaterIndex` (+7, late) | `AsteroidCollision` (+7) |
-| Sun 13 Dec | `CarFleet` (+7, late) | `Day01ArrayStack` (+14, late) |
-| Mon 14 Dec | `Day04LargestRectangle` (+7, late) | `Day00BuggyExample` (+7, late) |
-| Tue 15 Dec | `RemoveKAdjacentDuplicates` (+7, late) | `DailyTemperatures` (+7, late) |
-| Wed 16 Dec | `ScoreOfParentheses` (+7, late) | `GenerateParentheses` (+7, late) |
-| Thu 17 Dec | `ValidAnagram` (+7, late) | `ContainsDuplicate` (+7) |
-| Fri 18 Dec | `TwoSum` (+7) | free |
-| Wed 23 Dec | `Day02RpnEvaluator` (+14) | free |
-| Thu 24 Dec | `ValidParentheses` (+14) | free |
-| Fri 25 Dec | `MinStack` (+14) | free |
-| Sat 26 Dec | `AsteroidCollision` (+14) | `Day03NextGreaterIndex` (+14) |
-| Sun 27 Dec | `CarFleet` (+14) | free |
-| Mon 28 Dec | `Day04LargestRectangle` (+14) | `Day00BuggyExample` (+14) |
-| Tue 29 Dec | `RemoveKAdjacentDuplicates` (+14) | `DailyTemperatures` (+14) |
-| Wed 30 Dec | `ScoreOfParentheses` (+14) | `GenerateParentheses` (+14) |
-| Thu 31 Dec | `ValidAnagram` (+14) | `ContainsDuplicate` (+14) |
-| Fri 1 Jan | `TwoSum` (+14) | free |
-| Tue 12 Jan | `Day01ArrayStack` (+30) 🎓 | free |
-| Fri 22 Jan | `Day02RpnEvaluator` (+30) 🎓 | free |
-| Sat 23 Jan | `ValidParentheses` (+30) 🎓 | free |
-| Sun 24 Jan | `MinStack` (+30) 🎓 | free |
-| Mon 25 Jan | `AsteroidCollision` (+30) 🎓 | `Day03NextGreaterIndex` (+30) 🎓 |
-| Tue 26 Jan | `CarFleet` (+30) 🎓 | free |
-| Wed 27 Jan | `Day04LargestRectangle` (+30) 🎓 | `Day00BuggyExample` (+30) 🎓 |
-| Thu 28 Jan | `RemoveKAdjacentDuplicates` (+30) 🎓 | `DailyTemperatures` (+30) 🎓 |
-| Fri 29 Jan | `ScoreOfParentheses` (+30) 🎓 | `GenerateParentheses` (+30) 🎓 |
-| Sat 30 Jan | `ValidAnagram` (+30) 🎓 | `ContainsDuplicate` (+30) 🎓 |
-| Sun 31 Jan | `TwoSum` (+30) 🎓 | free |
+| Wed 9 Dec | `Day04LargestRectangle` (+3, late) | `Day00BuggyExample` (+3, late) |
+| Thu 10 Dec | `DailyTemperatures` (+3, late) | `RemoveKAdjacentDuplicates` (+3, late) |
+| Fri 11 Dec | `ScoreOfParentheses` (+3, late) | `GenerateParentheses` (+3, late) |
+| Sat 12 Dec | `ValidAnagram` (+3, late) | `Day02RpnEvaluator` (+7, late) |
+| Sun 13 Dec | `ContainsDuplicate` (+3, late) | `ValidParentheses` (+7, late) |
+| Mon 14 Dec | `TwoSum` (+3, late) | `MinStack` (+7, late) |
+| Tue 15 Dec | `Day03NextGreaterIndex` (+7, late) | `AsteroidCollision` (+7) |
+| Wed 16 Dec | `CarFleet` (+7, late) | `Day01ArrayStack` (+14, late) |
+| Thu 17 Dec | `Day04LargestRectangle` (+7, late) | `Day00BuggyExample` (+7, late) |
+| Fri 18 Dec | `RemoveKAdjacentDuplicates` (+7, late) | `DailyTemperatures` (+7, late) |
+| Sat 19 Dec | `ScoreOfParentheses` (+7, late) | `GenerateParentheses` (+7, late) |
+| Sun 20 Dec | `ValidAnagram` (+7, late) | `ContainsDuplicate` (+7) |
+| Mon 21 Dec | `TwoSum` (+7) | free |
+| Sat 26 Dec | `Day02RpnEvaluator` (+14) | free |
+| Sun 27 Dec | `ValidParentheses` (+14) | free |
+| Mon 28 Dec | `MinStack` (+14) | free |
+| Tue 29 Dec | `AsteroidCollision` (+14) | `Day03NextGreaterIndex` (+14) |
+| Wed 30 Dec | `CarFleet` (+14) | free |
+| Thu 31 Dec | `Day04LargestRectangle` (+14) | `Day00BuggyExample` (+14) |
+| Fri 1 Jan | `RemoveKAdjacentDuplicates` (+14) | `DailyTemperatures` (+14) |
+| Sat 2 Jan | `ScoreOfParentheses` (+14) | `GenerateParentheses` (+14) |
+| Sun 3 Jan | `ValidAnagram` (+14) | `ContainsDuplicate` (+14) |
+| Mon 4 Jan | `TwoSum` (+14) | free |
+| Fri 15 Jan | `Day01ArrayStack` (+30) 🎓 | free |
+| Mon 25 Jan | `Day02RpnEvaluator` (+30) 🎓 | free |
+| Tue 26 Jan | `ValidParentheses` (+30) 🎓 | free |
+| Wed 27 Jan | `MinStack` (+30) 🎓 | free |
+| Thu 28 Jan | `AsteroidCollision` (+30) 🎓 | `Day03NextGreaterIndex` (+30) 🎓 |
+| Fri 29 Jan | `CarFleet` (+30) 🎓 | free |
+| Sat 30 Jan | `Day04LargestRectangle` (+30) 🎓 | `Day00BuggyExample` (+30) 🎓 |
+| Sun 31 Jan | `RemoveKAdjacentDuplicates` (+30) 🎓 | `DailyTemperatures` (+30) 🎓 |
+| Mon 1 Feb | `ScoreOfParentheses` (+30) 🎓 | `GenerateParentheses` (+30) 🎓 |
+| Tue 2 Feb | `ValidAnagram` (+30) 🎓 | `ContainsDuplicate` (+30) 🎓 |
+| Wed 3 Feb | `TwoSum` (+30) 🎓 | free |
 
 > [!NOTE]
 > This calendar was rebuilt on **15 Nov (10 PM check)** with the same rule: 2 a day, the most overdue first (ties: a logged conceptual mistake first), each next gap counted from the pass date, every pass assumed clean. Total until everyone graduates: **55 redos from 16 Nov, 27 of them in November** (16-30 Nov), last graduation **Fri 15 Jan 2027**. The near-term rows moved because 14 and 15 Nov were one-slot days with no redos. **16 Nov update:** both 16 Nov redos were 🔶 (not cold), so they repeat +1 (22 Nov) and their later steps move: 26 Nov, 3/4 Dec, 17/18 Dec; **55 redos remain from 17 Nov**, last graduation **Sun 17 Jan 2027**. **18 Nov (Day 27 morning) rebuild:** the 17 Nov pair was not attempted, so every queued date moved one day and the whole calendar was re-simulated with the same rules (2 a day, most overdue first, gaps from the pass date, every pass assumed clean); `GenerateParentheses` now takes its place by due date (Tue 24 Nov) instead of the old 27 Nov free slot. **60 redos remain from 18 Nov**, last graduation **Tue 19 Jan 2027**. **18 Nov 10 PM check rebuild:** the 18 Nov pair was missed again (not failed, so no gap changed); every queued date moved one more day and the calendar was re-simulated with the same rules. **60 redos remain from 19 Nov**, last graduation **Wed 20 Jan 2027**. New problems (`ContainsDuplicate` onwards) join at +1 when verified and push later rows.
@@ -258,3 +259,6 @@
 > **Sun 29 Nov, Day 38 morning:** no student commits after the 28 Nov 10 PM check (tip `e5b2b60`), and that check did not move the queue, so the shift is made here: the missed Asteroid + Day04 pair is today's pair (same blank stubs, tests re-verified 28/28 and 36/36 against a reference that is not pushed) and every later slot moved one day (table above; CarFleet + GroupAnagrams now **Mon 7 Dec**). Missed is not failed: no gap changed. The projection after 5 Dec is stale by two slots and is rebuilt at tonight's 10 PM check. **18 problems** on the ladder. Spec: [day38.md redos](../tasks/day38.md#-redos-cold-cap-2).
 
 > **Sun 29 Nov, evening review (~8 PM IST):** neither redo attempted yet (`AsteroidCollisionRedoNov17` 0/28, `Day04LargestRectangleRedoNov28` 0/36); no student commits today. No redo graded, no row changed; both still due tonight (10 PM check shifts the queue if missed). Spec: [day38.md evening](../tasks/day38.md#-evening-filled-by-the-evening-review).
+
+
+> **Sun 29 Nov, 10 PM check (Day 38):** no student commits or chat answers after the evening review (tip `a7d1c40`; last student code `a7ba6d5`, 27 Nov). `AsteroidCollisionRedoNov17` (0/28) and `Day04LargestRectangleRedoNov28` (0/36) missed again (not failed: no gap changed) → **Mon 30 Nov**; every later near-term slot moved one day (CarFleet + GroupAnagrams now **Tue 8 Dec**) and the projected calendar was shifted three days to start after it. **18 problems** on the ladder. Spec: [day38.md end of day](../tasks/day38.md#-end-of-day-filled-by-the-10-pm-check).
