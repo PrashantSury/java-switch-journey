@@ -1,10 +1,10 @@
 # 📈 Progress
 
-Last updated: Sun 29 Nov 2026 (Day 38, morning session)
+Last updated: Sun 29 Nov 2026 (Day 38, evening review)
 
 ## 🧩 DSA
 
-**Verified: 11 of 45–50** by mid-Jan 2027 (28 Nov evening, fresh clone at `5fb734a`: `mvn test` 807/807 green; `-Popen` 64 run / 64 red, the two redo stubs; no student commits since `a7ba6d5`, 27 Nov) · details per problem in [PROBLEMS.md](PROBLEMS.md)
+**Verified: 11 of 45–50** by mid-Jan 2027 (29 Nov evening, fresh clone at `d96e20b`: `mvn test` 807/807 green; `-Popen` 64 run / 64 red, the two redo stubs; no student commits since `a7ba6d5`, 27 Nov) · details per problem in [PROBLEMS.md](PROBLEMS.md)
 
 | Problem | Pattern | Status | Tests | Solved | Notes |
 |---|---|---|---|---|---|
@@ -93,13 +93,13 @@ Sat 28 pair missed (not failed) → moved to Sun 29, every later row one day lat
 
 | Date | DSA | Buggy | Banking |
 |---|---|---|---|
-| Sun 22 Nov | — | — | — |
 | Mon 23 Nov | 6 | — | — |
 | Tue 24 Nov | — | — | — |
 | Wed 25 Nov | — | — | — |
 | Thu 26 Nov | — | — | — |
 | Fri 27 Nov | 8 | 8 | — |
 | Sat 28 Nov | — | — | — |
+| Sun 29 Nov | — | — | — |
 
 ## 📦 History
 
