@@ -1,6 +1,6 @@
 # 🗂️ Problem tracker
 
-Every problem, then a cheat sheet per pattern. Facts as of 27 Nov 2026; next redo dates are kept by the coach in `revision/redo-schedule.md`.
+Every problem, then a cheat sheet per pattern. Facts as of 30 Nov 2026; next redo dates are kept by the coach in `revision/redo-schedule.md`.
 
 ✅ completed · 🔴 revision required · ⬜ not started · 🔶 hints / after a fix · ❌ conceptual miss · E/M/H difficulty · blank = not recorded
 
@@ -8,7 +8,7 @@ Every problem, then a cheat sheet per pattern. Facts as of 27 Nov 2026; next red
 | Pattern | Done | Open | Problems |
 |---|---|---|---|
 | Stack (incl. monotonic stack) | 13 | 0 | ValidParentheses, MinStack, Evaluate RPN, GenerateParentheses, DailyTemperatures, CarFleet, LargestRectangle, AsteroidCollision, ScoreOfParentheses, RemoveKAdjacentDuplicates, NextGreaterIndex, DecodeString, ArrayStack |
-| Arrays & Hashing | 4 | 0 | ContainsDuplicate, ValidAnagram, TwoSum, GroupAnagrams |
+| Arrays & Hashing | 4 | 1 | ContainsDuplicate, ValidAnagram, TwoSum, GroupAnagrams, TopKFrequentElements (open) |
 | Warm-up | 1 | 0 | Day00BuggyExample |
 
 ## 🧩 DSA problems (`src/main/java/com/prashant/dsa/<pattern>/`)
@@ -26,6 +26,7 @@ Every problem, then a cheat sheet per pattern. Facts as of 27 Nov 2026; next red
 | 10 | Valid Anagram | 242 | E | Frequency counting (`int[26]`) | [ValidAnagram](src/main/java/com/prashant/dsa/arrayshashing/ValidAnagram.java) | 18 | 19 Nov | ❌ sums → fixed | |
 | 11 | Two Sum | 1 | E | Complement lookup (value → index map) | [TwoSum](src/main/java/com/prashant/dsa/arrayshashing/TwoSum.java) | 19 | 23 Nov | 🔶 | |
 | 12 | Group Anagrams | 49 | M | Canonical key → list (hash map grouping) | [GroupAnagrams](src/main/java/com/prashant/dsa/arrayshashing/GroupAnagrams.java) | 22 | 27 Nov | 🔶 day-4 skeleton; a-z IAE guard after review (`a7ba6d5`) | |
+| 13 | Top K Frequent Elements | 347 | M | Count, then bucket by count (heap of size k as the alternative) | [TopKFrequentElements](src/main/java/com/prashant/dsa/arrayshashing/TopKFrequentElements.java) | 27 | | | ⬜ open (assigned 30 Nov) |
 
 ## 🐞 Buggy rounds (`src/main/java/com/prashant/dailytests/`)
 | Round | Problem | LC | Diff | Pattern | Tests | Fixed | Hint | Redos (file · date · result) |
