@@ -1,10 +1,10 @@
 # 📈 Progress
 
-Last updated: Mon 30 Nov 2026 (Day 39, morning session)
+Last updated: Mon 30 Nov 2026 (Day 39, 10 PM check)
 
 ## 🧩 DSA
 
-**Verified: 11 of 45–50** by mid-Jan 2027 (30 Nov morning, fresh clone at `52f02b5`: `mvn test` 807/807 green; `-Popen` 91 run / 91 red = TopK stub + the two redo stubs; no student commits since `a7ba6d5`, 27 Nov) · details per problem in [PROBLEMS.md](PROBLEMS.md)
+**Verified: 11 of 45–50** by mid-Jan 2027 (30 Nov evening, fresh clone at `125c21b`: `mvn test` 807/807 green; `-Popen` 91 run / 91 red = TopK stub + the two redo stubs; no student commits since `a7ba6d5`, 27 Nov) · details per problem in [PROBLEMS.md](PROBLEMS.md)
 
 | Problem | Pattern | Status | Tests | Solved | Notes |
 |---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Last updated: Mon 30 Nov 2026 (Day 39, morning session)
 | GroupAnagrams | Arrays & Hashing | ✅ | 22/22 | 27 Nov | day 4, full skeleton 🔶; a-z IAE guard `a7ba6d5` |
 | TopKFrequentElements | Arrays & Hashing | ⬜ | 0/27 | | assigned 30 Nov (A&H 5 of 9) |
 
-**Open now:** TopKFrequentElements 0/27 (day 1, assigned Mon 30 Nov) · Asteroid 0/28 and LargestRect 0/36 cold redos (missed Sat and Sun) · [day39.md](tasks/day39.md)
+**Open now:** TopKFrequentElements 0/27 (day 1, assigned Mon 30 Nov) · Asteroid 0/28 and LargestRect 0/36 cold redos (missed Sat, Sun and Mon → Tue 1 Dec) · [day39.md](tasks/day39.md)
 
 **Weak spots**
 - 🔴 Cold recall: redos copied (ScoreOf, RemoveK 16 Nov; CarFleet 27 Nov) or skipped (Asteroid, due since 1 Nov) · pack in [day38.md item 1](tasks/day38.md#1--cold-recall-pack-carried-weekend-review-15-min)
@@ -66,7 +66,7 @@ Run `mvn -f banking-app/pom.xml verify` (Docker running)
 | 9 Statements / Reports | scheduled jobs, batch reads | ⬜ | | |
 | 10 Audit / Compliance | append-only audit, trigger, `REVOKE` | ⬜ | | |
 
-**Open now:** Task 1.1 V2 auth tables + `AuthSchemaIT` (0/2), day 7 Mon 30: steps 1-2 (`users` + test 2), then steps 3-4 · [day39.md](tasks/day39.md)
+**Open now:** Task 1.1 V2 auth tables + `AuthSchemaIT` (0/2), day 7, nothing pushed by Mon 30 evening: steps 1-2 (`users` + test 2), then steps 3-4 · [day39.md](tasks/day39.md)
 
 **Weak spots** (from Spring history)
 - HTTP semantics: status codes, idempotency, PUT vs PATCH
@@ -82,25 +82,24 @@ Next due (cold, max 2 a day) · full calendar: [redo-schedule.md](revision/redo-
 
 | Date | Redo 1 | Redo 2 |
 |---|---|---|
-| Mon 30 Nov | AsteroidCollision (+1, ⏰ due 1 Nov) 0/28, cold in `AsteroidCollisionRedoNov17` | Day04LargestRectangle (+1) 0/36, cold in `Day04LargestRectangleRedoNov28` |
-| Tue 1 Dec | Day01ArrayStack (+7) | Day00BuggyExample (+1) |
-| Wed 2 Dec | Day02RpnEvaluator (+3) | DailyTemperatures (+1) |
-| Thu 3 Dec | ValidParentheses (+3) | MinStack (+3) |
-| Fri 4 Dec | RemoveKAdjacentDuplicates (+1 repeat, new blank stub) | ScoreOfParentheses (+1 repeat, new blank stub) |
+| Tue 1 Dec | AsteroidCollision (+1, ⏰ due 1 Nov) 0/28, cold in `AsteroidCollisionRedoNov17` | Day04LargestRectangle (+1) 0/36, cold in `Day04LargestRectangleRedoNov28` |
+| Wed 2 Dec | Day01ArrayStack (+7) | Day00BuggyExample (+1) |
+| Thu 3 Dec | Day02RpnEvaluator (+3) | DailyTemperatures (+1) |
+| Fri 4 Dec | ValidParentheses (+3) | MinStack (+3) |
 
-Sun 29 pair missed (not failed) → moved to Mon 30, every later row one day later; last graduation Wed 3 Feb 2027 if every redo is clean.
+Mon 30 pair missed (not failed) → moved to Tue 1 Dec, every later row one day later; last graduation Thu 4 Feb 2027 if every redo is clean.
 
 ## 📈 Scores (last 7 days)
 
 | Date | DSA | Buggy | Banking |
 |---|---|---|---|
-| Mon 23 Nov | 6 | — | — |
 | Tue 24 Nov | — | — | — |
 | Wed 25 Nov | — | — | — |
 | Thu 26 Nov | — | — | — |
 | Fri 27 Nov | 8 | 8 | — |
 | Sat 28 Nov | — | — | — |
 | Sun 29 Nov | — | — | — |
+| Mon 30 Nov | — | — | — |
 
 ## 📦 History
 

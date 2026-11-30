@@ -369,19 +369,39 @@ for (int a : asteroids) {
 
 | Track | Score /10 | Evidence |
 |---|---|---|
-| 🧩 DSA | | |
-| 🏦 Banking | | |
-| 🐞 Buggy | | |
+| 🧩 DSA | — (unscored) | No student commits today (only the 3 Lumi morning commits, ~6:20 AM IST) and no chat answers on record: `TopKFrequentElements` 0/27, `AsteroidCollisionRedoNov17` 0/28, `Day04LargestRectangleRedoNov28` 0/36, Q1-Q3 open; last score 8 (27 Nov) |
+| 🏦 Banking | — (unscored) | Still only `V1` in `db/migration`; `AuthSchemaIT` 0/2 stubs; `verify -DskipITs` ✅, **integration tests not run** (no Docker on the review box) |
+| 🐞 Buggy | — (unscored) | Mon slot = write-ups Q7-Q8, neither answered; no round today (by plan); last score 8 (27 Nov) |
 
 | Tonight (in order) | Tomorrow |
 |---|---|
-| | |
+| 1. 🔁 `AsteroidCollisionRedoNov17` cold, 25-min timer: pattern line + time/space with a **because** + 3-5 pseudocode lines, then Java; push even if red · 2. 🧩 Top K: pseudocode + brute force + pattern/time/space first, then code; push even if red · 3. 🏦 Task 1.1 steps 1-2 (`auth.users` + test 2), push · 4. 🐞 Q7-Q8 in chat (~10 min) · (`Day04LargestRectangleRedoNov28` only if energy is left) | Tue 1 Dec (per plan): 🐞 `Buggy07` (Arrays & Hashing) · 🧩 Top K day 2 (guiding answers + partial skeleton) if not green tonight · 🏦 Task 1.1 steps 3-4 (or 1-2 if still open) · redos per the 10 PM check (Day01 + Day00, or Asteroid + Day04 again if missed) |
+
+<details><summary>📋 Review details (30 Nov, ~8 PM IST)</summary>
+
+- **Today's commits (IST):** `76fa659`, `f854a40`, `125c21b` (all ~6:20 AM, Day 39 morning session by Lumi). Last student code `a7ba6d5` (27 Nov 9:33 PM). No chat answers on record for Q1-Q8 (today's chat was about the quiz app, not this repo).
+- **Fresh clone at `125c21b`, JDK 21.0.13:** `mvn test` ✅ **807 run, 0 failures** (green, no break). `mvn test -Popen` ❌ 91 run / 91 red = `TopKFrequentElementsTest` 0/27 · `AsteroidCollisionRedoNov17Test` 0/28 · `Day04LargestRectangleRedoNov28Test` 0/36 (all still `TODO` stubs). Nothing passed → `open-stubs.txt`, PROBLEMS.md unchanged.
+- **Banking:** no Docker → `mvn -f banking-app/pom.xml -DskipITs verify` ✅ BUILD SUCCESS; **integration tests not run**. No new code to review; TASKS.md unchanged (1.1 🟡, day 7).
+- **Topics:** 🟢 Strong: Stack patterns (originals all green), anagram key design, Flyway/unique-index concepts (27 Nov). 🟡 Moderate: frequency counting, spec guards, loop index vs string position (Q7 open). 🔴 Weak: cold recall (Asteroid redo due since 1 Nov, still 0/28; fourth day missed). ⬜ Pending: Top K, both redos, Task 1.1 steps 1-2, Q1-Q8. ⛔ Blocked: none.
+- **Redos:** none attempted → none graded; no ladder step changed (the 10 PM check shifts the queue if still missed). No cosmetic fixes, no new mistakes logged (no new work).
+- **Note:** three days in a row with no student commits (28-30 Nov). The DSA pace needs a new problem every weekday; one 25-minute red push tonight is worth more than a perfect plan tomorrow.
+
+</details>
+
+<details><summary>🔴 Weak pack: cold recall (compact, reuses today's items)</summary>
+
+- **Note:** a redo tests the *pattern*, not the file. Blank file, original closed, pattern line first; a red cold push is useful data, a copied green one is zero signal.
+- **Conceptual:** in one sentence each, the 3 cases when a left-moving asteroid meets a right-moving stack top (smaller, equal, bigger) and what happens to the stack.
+- **Implementation:** `AsteroidCollisionRedoNov17` cold, 25 min, push even if red (no new file).
+- **Debugging:** after the push, find the input that breaks this loop and fix it: `while (!st.isEmpty() && st.peek() > 0 && a < 0 && st.peek() < -a) st.pop(); st.push(a);` (hint: equal sizes, and a left-mover that loses).
+
+</details>
 
 ## 🌒 End of day (filled by the 10 PM check)
 
 | Time (IST) | What changed | Result |
 |---|---|---|
-| | | |
+| 10:00 PM | No student pushes or chat answers since the evening review; last student code still `a7ba6d5` (27 Nov, 9:33 PM IST). Evening-review records pushed together with this check. | Nothing new to verify; records unchanged (TopK 0/27, Asteroid redo 0/28, LargestRect redo 0/36, Task 1.1 🟡 day 7, Q1-Q8 open). Redo pair → Tue 1 Dec, queue moved one slot. Third day with no activity → offered to slow the pace. **Tomorrow's first task (Tue 1 Dec):** 🔁 `AsteroidCollisionRedoNov17` cold on a 25-min timer, push even if red. |
 
 <details><summary>🧹 Coach notes (state, housekeeping)</summary>
 
