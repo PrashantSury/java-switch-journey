@@ -1,6 +1,6 @@
 # 🗂️ Problem tracker
 
-Every problem, then a cheat sheet per pattern. Facts as of 30 Nov 2026; next redo dates are kept by the coach in `revision/redo-schedule.md`.
+Every problem, then a cheat sheet per pattern. Facts as of 1 Dec 2026; next redo dates are kept by the coach in `revision/redo-schedule.md`.
 
 ✅ completed · 🔴 revision required · ⬜ not started · 🔶 hints / after a fix · ❌ conceptual miss · E/M/H difficulty · blank = not recorded
 
@@ -38,6 +38,7 @@ Every problem, then a cheat sheet per pattern. Facts as of 30 Nov 2026; next red
 | [Day04LargestRectangle](src/main/java/com/prashant/dailytests/Day04LargestRectangle.java) | Largest Rectangle in Histogram | 84 | H | Monotonic stack | 36 | 5 Nov | | |
 | [Day05DecodeString](src/main/java/com/prashant/dailytests/Day05DecodeString.java) | Decode String | 394 | M | Stack of (count, text) | 25 | 19 Nov | 🔶 | |
 | [Day06FirstUniqueCode](src/main/java/com/prashant/dailytests/Day06FirstUniqueCode.java) | first index whose code appears once | | E | Frequency counting | 20 | 27 Nov | 🔶 loop header given | |
+| [Buggy07SmsFromPool](src/main/java/com/prashant/dailytests/Buggy07SmsFromPool.java) | build a text from a character pool, each char once | 383 (variant) | E | Frequency counting (`HashMap`, decrement) | 22 | | | ⬜ open (assigned 1 Dec) |
 
 ## 📒 Cheat sheets
 
