@@ -266,3 +266,5 @@
 
 
 > **Sun 29 Nov, 10 PM check (Day 38):** no student commits or chat answers after the evening review (tip `a7d1c40`; last student code `a7ba6d5`, 27 Nov). `AsteroidCollisionRedoNov17` (0/28) and `Day04LargestRectangleRedoNov28` (0/36) missed again (not failed: no gap changed) → **Mon 30 Nov**; every later near-term slot moved one day (CarFleet + GroupAnagrams now **Tue 8 Dec**) and the projected calendar was shifted three days to start after it. **18 problems** on the ladder. Spec: [day38.md end of day](../tasks/day38.md#-end-of-day-filled-by-the-10-pm-check).
+
+> **Tue 1 Dec, evening review (~8 PM IST):** no student commits today (tip `2e895d3`, the morning session); `AsteroidCollisionRedoNov17` 0/28 and `Day04LargestRectangleRedoNov28` 0/36 re-run on a fresh clone. Not graded, no gap changed; both carry to **Wed 2 Dec** if still missed tonight (a push before the 10 PM check still counts; the 10 PM check moves the later queue one day). Spec: [day40.md evening](../tasks/day40.md#-evening-filled-by-the-evening-review).

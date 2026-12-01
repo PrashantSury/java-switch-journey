@@ -422,13 +422,24 @@ for (int a : asteroids) {
 
 | Track | Score /10 | Evidence |
 |---|---|---|
-| 🧩 DSA | | |
-| 🏦 Banking | | |
-| 🐞 Buggy | | |
+| 🧩 DSA | — (unscored) | No student commits today (only Lumi's 4 morning commits, ~6:17 AM IST) and no chat answers: `TopKFrequentElements` 0/27, `AsteroidCollisionRedoNov17` 0/28, `Day04LargestRectangleRedoNov28` 0/36, Q1-Q10 open; last score 8 (27 Nov) |
+| 🏦 Banking | — (unscored) | Still only `V1` in `db/migration`; `AuthSchemaIT` 0/2 stubs; `verify -DskipITs` ✅, **integration tests not run** (no Docker on the review box) |
+| 🐞 Buggy | — (unscored) | `Buggy07SmsFromPool` untouched, 12/22 as shipped (10 failing); last score 8 (27 Nov) |
 
 | Tonight (in order) | Tomorrow |
 |---|---|
-| | |
+| 1. 🔁 `AsteroidCollisionRedoNov17` cold, 25 min, push even if red · 2. 🐞 `Buggy07` (15 min, read the 10 failing tests first), push · 3. 🧩 Top K: G1-G5 answers + 3-5 pseudocode lines, then code; push even if red · 4. 🏦 Task 1.1 step 1 (`auth.users` + unique index in V2), push · (`Day04LargestRectangleRedoNov28` only if energy is left) | Wed 2 Dec: anything above still red carries (Top K is past its 2-day limit → the morning session settles it before any new problem) · 🏦 Task 1.1 step 2 (or step 1 if still open) · 🔁 Asteroid + Day04 carry to Wed 2 Dec if missed tonight (no gap change; the 10 PM check moves the queue) |
+
+<details><summary>📋 Review details (1 Dec, ~8 PM IST)</summary>
+
+- **Today's commits (IST):** `437f048`, `7e186c9`, `f1c017a`, `2e895d3` (all ~6:17 AM, Day 40 morning session by Lumi). Last student code `a7ba6d5` (27 Nov 9:33 PM). No chat answers for Q1-Q10. 4th quiet day (28 Nov-1 Dec).
+- **Fresh clone at `2e895d3`, JDK 21.0.13:** `mvn test` ✅ **807 run, 0 failures** (green, no break). `mvn test -Popen` ❌ 113 run / 101 red = `TopKFrequentElementsTest` 0/27 · `AsteroidCollisionRedoNov17Test` 0/28 · `Day04LargestRectangleRedoNov28Test` 0/36 · `Buggy07SmsFromPoolTest` 12/22 (same as this morning). Nothing passed → `open-stubs.txt`, PROBLEMS.md unchanged.
+- **Banking:** no Docker → `mvn -f banking-app/pom.xml -DskipITs verify` ✅ BUILD SUCCESS; **integration tests not run**. No new code; TASKS.md unchanged (1.1 🟡, day 8).
+- **Topics:** 🟢 Strong: Stack patterns (originals green), anagram key design, Flyway/unique-index concepts (27 Nov). 🟡 Moderate: frequency counting, spec guards, loop index vs string position. 🔴 Weak: cold recall (Asteroid redo due since 1 Nov, 0/28, 5th day missed): pack already in [day39.md evening](day39.md#-evening-filled-by-the-evening-review) and [day38.md item 1](day38.md#1--cold-recall-pack-carried-weekend-review-15-min), reuse it. ⬜ Pending: Top K, Buggy07, both redos, Task 1.1 step 1, Q1-Q10, 📌 items. ⛔ Blocked: none.
+- **Redos:** none attempted → none graded; no gap changed. No cosmetic fixes, no new mistakes logged (no new work).
+- **Note:** one 25-minute red push tonight (Asteroid or Buggy07) breaks the 4-day gap; that is worth more than finishing everything.
+
+</details>
 
 ## 🌒 End of day (filled by the 10 PM check)
 

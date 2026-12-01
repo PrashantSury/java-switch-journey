@@ -1,10 +1,10 @@
 # 📈 Progress
 
-Last updated: Tue 1 Dec 2026 (Day 40, morning session)
+Last updated: Tue 1 Dec 2026 (Day 40, evening review)
 
 ## 🧩 DSA
 
-**Verified: 11 of 45–50** by mid-Jan 2027 (1 Dec morning, scratch clone at `f36d549`: `mvn test` 807/807 green; `-Popen` 113 run / 101 red = TopK stub, the two redo stubs, Buggy07 12/22; no student commits since `a7ba6d5`, 27 Nov) · details per problem in [PROBLEMS.md](PROBLEMS.md)
+**Verified: 11 of 45–50** by mid-Jan 2027 (1 Dec evening, fresh clone at `2e895d3`: `mvn test` 807/807 green; `-Popen` 113 run / 101 red = TopK stub, the two redo stubs, Buggy07 12/22; no student commits since `a7ba6d5`, 27 Nov) · details per problem in [PROBLEMS.md](PROBLEMS.md)
 
 | Problem | Pattern | Status | Tests | Solved | Notes |
 |---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Last updated: Tue 1 Dec 2026 (Day 40, morning session)
 | GroupAnagrams | Arrays & Hashing | ✅ | 22/22 | 27 Nov | day 4, full skeleton 🔶; a-z IAE guard `a7ba6d5` |
 | TopKFrequentElements | Arrays & Hashing | ⬜ | 0/27 | | assigned 30 Nov (A&H 5 of 9); day 2 of 2 on 1 Dec, partial skeleton |
 
-**Open now:** TopKFrequentElements 0/27 (day 2 of 2, guiding questions + partial skeleton) · Asteroid 0/28 and LargestRect 0/36 cold redos due Tue 1 Dec · [day40.md](tasks/day40.md)
+**Open now:** TopKFrequentElements 0/27 (day 2 of 2, guiding questions + partial skeleton) · Asteroid 0/28 and LargestRect 0/36 cold redos due Tue 1 Dec (not attempted by 8 PM) · [day40.md](tasks/day40.md)
 
 **Weak spots**
 - 🔴 Cold recall: redos copied (ScoreOf, RemoveK 16 Nov; CarFleet 27 Nov) or skipped (Asteroid, due since 1 Nov) · pack in [day38.md item 1](tasks/day38.md#1--cold-recall-pack-carried-weekend-review-15-min)
@@ -42,7 +42,7 @@ Last updated: Tue 1 Dec 2026 (Day 40, morning session)
 | Day06 | first unique code | ✅ 20/20 | 8 | 27 Nov; last loop bound was `26`; Q10 🔶 |
 | Buggy07 | SMS from a character pool (Ransom Note shape) | ⬜ 12/22 | | Tue 1 Dec round, Arrays & Hashing |
 
-**Open now:** `Buggy07SmsFromPool` 12/22 (assigned Tue 1 Dec) · Day06 + Two Sum write-ups in 📌 Pending of [day40.md](tasks/day40.md)
+**Open now:** `Buggy07SmsFromPool` 12/22 (assigned Tue 1 Dec, untouched by 8 PM) · Day06 + Two Sum write-ups in 📌 Pending of [day40.md](tasks/day40.md)
 
 **Weak spots**
 - Loop index vs string position (Day06 code fixed 27 Nov; Q10 still 🔶 at 9:34 PM: said AIOOBE, it is `StringIndexOutOfBoundsException`; missed the silent wrong answer on 30 chars) · logged in [mistakes/dsa.md](revision/mistakes/dsa.md)
@@ -67,7 +67,7 @@ Run `mvn -f banking-app/pom.xml verify` (Docker running)
 | 9 Statements / Reports | scheduled jobs, batch reads | ⬜ | | |
 | 10 Audit / Compliance | append-only audit, trigger, `REVOKE` | ⬜ | | |
 
-**Open now:** Task 1.1 V2 auth tables + `AuthSchemaIT` (0/2), day 8, nothing pushed by Tue 1 morning: step 1 today (`auth.users` + index), then test 2, then steps 3-4 · [day40.md](tasks/day40.md)
+**Open now:** Task 1.1 V2 auth tables + `AuthSchemaIT` (0/2), day 8, nothing pushed by Tue 1 evening: step 1 today (`auth.users` + index), then test 2, then steps 3-4 · [day40.md](tasks/day40.md)
 
 **Weak spots** (from Spring history)
 - HTTP semantics: status codes, idempotency, PUT vs PATCH
@@ -94,13 +94,13 @@ Mon 30 pair missed (not failed) → moved to Tue 1 Dec, every later row one day 
 
 | Date | DSA | Buggy | Banking |
 |---|---|---|---|
-| Tue 24 Nov | — | — | — |
 | Wed 25 Nov | — | — | — |
 | Thu 26 Nov | — | — | — |
 | Fri 27 Nov | 8 | 8 | — |
 | Sat 28 Nov | — | — | — |
 | Sun 29 Nov | — | — | — |
 | Mon 30 Nov | — | — | — |
+| Tue 1 Dec | — | — | — |
 
 ## 📦 History
 
