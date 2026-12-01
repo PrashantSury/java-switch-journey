@@ -9,3 +9,4 @@
 **/dailytests/redo/AsteroidCollisionRedoNov17Test.java
 **/dailytests/redo/Day04LargestRectangleRedoNov28Test.java
 **/dsa/arrayshashing/TopKFrequentElementsTest.java
+**/dailytests/Buggy07SmsFromPoolTest.java
