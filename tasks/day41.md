@@ -437,13 +437,24 @@ for (int a : asteroids) {
 
 | Track | Score /10 | Evidence |
 |---|---|---|
-| 🧩 DSA | | |
-| 🏦 Banking | | |
-| 🐞 Buggy | | |
+| 🧩 DSA | — (unscored) | No student commits since `a7ba6d5` (27 Nov); today only Lumi's 3 morning commits (`3fe7ce7`, `2ac5e7c`, `5343e4a`, ~6:13 AM IST); no chat answers. Fresh clone: `TopKFrequentElementsTest` 0/27 (stub), `AsteroidCollisionRedoNov17Test` 0/28, `Day04LargestRectangleRedoNov28Test` 0/36; Q1-Q5, Q10 open |
+| 🏦 Banking | — (unscored) | Still only `V1` in `db/migration`; `AuthSchemaIT` 0/2 stubs; `-DskipITs verify` ✅, **integration tests not run** (no Docker on the review box) |
+| 🐞 Buggy | — (unscored) | `Buggy07SmsFromPool` untouched, 12/22 as shipped (10 failing); Q7-Q9 open; last score 8 (27 Nov) |
 
 | Tonight (in order) | Tomorrow |
 |---|---|
-| | |
+| 1. 🧩 Top K: G1-G5 answers + 3-5 pseudocode lines first, then the 4 skeleton blanks; push even if red · 2. 🏦 Task 1.1 step 1 (1a decision comments + 1b `auth.users` + index in V2), push · 3. 🐞 `Buggy07` (15 min, read the 10 failing tests first), push · 4. 🔁 Asteroid redo, cold 25 min (LargestRect only if energy is left) | Thu 3 Dec: Top K pseudocode first, then the blanks (day 4; still blocks any new problem) · 🏦 Task 1.1 step 1 if still open (else step 2) · 🐞 `Buggy07` (Friday's round waits for it) · 🔁 Asteroid + LargestRect cold (moved to Thu 3 Dec tonight, no gap change; later queue one day later) |
+
+<details><summary>📋 Review details (2 Dec, ~8 PM IST)</summary>
+
+- **Today's commits (IST):** `3fe7ce7`, `2ac5e7c`, `5343e4a` (~6:13 AM, Day 41 morning session by Lumi). Last student code `a7ba6d5` (27 Nov 9:33 PM). No chat answers for Q1-Q10. 5th quiet day (28 Nov-2 Dec).
+- **Fresh clone at `5343e4a`, JDK 21.0.13:** `mvn test` ✅ **807 run, 0 failures, 0 errors** (green, no break). `mvn test -Popen` ❌ 113 run / 101 red = `TopKFrequentElementsTest` 0/27 · `AsteroidCollisionRedoNov17Test` 0/28 · `Day04LargestRectangleRedoNov28Test` 0/36 · `Buggy07SmsFromPoolTest` 12/22 (same as this morning). Nothing passed → `open-stubs.txt`, PROBLEMS.md unchanged.
+- **Banking:** no Docker → `mvn -f banking-app/pom.xml -DskipITs verify` ✅ BUILD SUCCESS (0 unit tests; `BankingApplicationIT`, `AuthSchemaIT` skipped); **integration tests not run**. No new code; TASKS.md unchanged (1.1 🟡, day 9).
+- **Topics:** ⬜ Pending: Top K (bucket by count), Buggy07 (frequency map), Asteroid + LargestRect cold redos, Task 1.1 step 1 (V2 `auth.users` + index), Q1-Q10, 📌 items. No topic moved today (no new evidence). 🔴 Cold recall stays the weak spot (pack in [day38.md item 1](day38.md#1--cold-recall-pack-carried-weekend-review-15-min)). ⛔ Blocked: none.
+- **Redos:** none attempted → none graded, no gap changed; both moved to Thu 3 Dec at this review (queue one day later, last graduation Sat 6 Feb 2027; the 10 PM check does not shift again). No cosmetic fixes, no new mistakes logged (no new work). Count stays **11 of 45-50**.
+- **Note:** one red push tonight (Top K pseudocode + blanks, 15 min) breaks the 5-day gap; that is worth more than finishing everything.
+
+</details>
 
 ## 🌒 End of day (filled by the 10 PM check)
 
