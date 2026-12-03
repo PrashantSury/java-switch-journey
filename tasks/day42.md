@@ -416,13 +416,33 @@ for (int a : asteroids) {
 
 | Track | Score /10 | Evidence |
 |---|---|---|
-| 🧩 DSA | | |
-| 🏦 Banking | | |
-| 🐞 Buggy | | |
+| 🧩 DSA | — (unscored) | No student commits since `a7ba6d5` (27 Nov); today only Lumi's 3 morning commits (`0b0cd7d`, `a9e6a96`, `c9491f3`, ~6:18 AM IST); no chat answers on record. Fresh clone: `TopKFrequentElementsTest` 0/27 (stub), `AsteroidCollisionRedoNov17Test` 0/28, `Day04LargestRectangleRedoNov28Test` 0/36; Q1-Q5, Q10 open |
+| 🏦 Banking | — (unscored) | Still only `V1` in `db/migration`; `AuthSchemaIT` 0/2 stubs; `-DskipITs verify` ✅, **integration tests not run** (no Docker on the review box); Q4-Q6 answers already graded 27 Nov, nothing new |
+| 🐞 Buggy | — (unscored) | `Buggy07SmsFromPool` untouched, 12/22 as shipped (10 failing); Q7-Q9 open; last score 8 (27 Nov) |
 
 | Tonight (in order) | Tomorrow |
 |---|---|
-| 1. ... | ... |
+| 1. 🧩 Top K: 3-5 pseudocode lines, then fill blanks A + B in the day-4 skeleton (10 min), push even if red · 2. 🏦 Task 1.1 step 1 (pick A/B in 1a, write `auth.users` + index in V2), push · 3. 🐞 `Buggy07` (15 min, read the 10 failing tests first), push · 4. 🔁 Asteroid redo, cold 25 min (LargestRect only if energy is left) | Fri 4 Dec: Top K first if still open (still blocks any new problem) · 🐞 `Buggy07` (Friday's `Buggy08` waits for 22/22) · 🏦 Task 1.1 step 1 if open (else step 2) · 🔁 Asteroid + LargestRect cold (moved to Fri 4 Dec tonight, no gap change) |
+
+<details><summary>📋 Review details (3 Dec, ~8 PM IST)</summary>
+
+- **Today's commits (IST):** `0b0cd7d`, `a9e6a96`, `c9491f3` (~6:18 AM, Day 42 morning session by Lumi). Last student code `a7ba6d5` (27 Nov 9:33 PM). No chat answers on record for Q1-Q10. 6th quiet day (28 Nov-3 Dec).
+- **Fresh clone at `c9491f3`, JDK 21.0.13:** `mvn test` ✅ **807 run, 0 failures, 0 errors** (green, no break). `mvn test -Popen` ❌ 113 run / 101 red = `TopKFrequentElementsTest` 0/27 · `AsteroidCollisionRedoNov17Test` 0/28 · `Day04LargestRectangleRedoNov28Test` 0/36 · `Buggy07SmsFromPoolTest` 12/22 (same as this morning). Nothing passed → `open-stubs.txt`, PROBLEMS.md unchanged.
+- **Banking:** no Docker → `mvn -f banking-app/pom.xml -DskipITs verify` ✅ BUILD SUCCESS (0 unit tests; `BankingApplicationIT`, `AuthSchemaIT` skipped); **integration tests not run**. No new code; TASKS.md unchanged (1.1 🟡, day 10).
+- **Topics:** 🔴 Weak: cold recall (pack below). ⬜ Pending: Top K (bucket by count), Buggy07 (frequency map), Asteroid + LargestRect cold redos, Task 1.1 step 1 (V2 `auth.users` + index), Q1-Q10, 📌 items. 🟡 Moderate (unchanged, no new evidence): frequency counting, solving without a skeleton, spec guards. ⛔ Blocked: `Buggy08` (waits for `Buggy07`).
+- **Redos:** none attempted → none graded, no gap changed; both moved to Fri 4 Dec at this review (queue one day later, last graduation Sun 7 Feb 2027; the 10 PM check does not shift again). No cosmetic fixes, no new mistakes logged (no new work). Count stays **11 of 45-50**; ceiling now ~42 by Fri 15 Jan (31 weekdays left).
+- **Note:** six quiet days in a row. One small red push tonight (Top K blanks, 10 min) matters more than finishing the list.
+
+</details>
+
+<details><summary>🔴 Weak: cold recall pack (10-15 min, optional tonight)</summary>
+
+- **Notes:** a cold redo = blank file, no peeking, pattern + time + space lines first. Copying the original only proves you can copy; the redo tests whether the idea comes back on its own.
+- **Conceptual:** In Asteroid Collision, why does each asteroid get pushed and popped at most once, and what does that say about the total time? (Answer with "O(n) because ...".)
+- **Implementation:** On paper, no IDE: write the 3-5 pseudocode lines for Asteroid Collision (stack, the three cases: top smaller / equal / bigger). Then open `AsteroidCollisionRedoNov17` and turn only those lines into Java.
+- **Debugging:** this loop gives `[-5]` for `[5, -5]`. Which branch is wrong and what is the one-line fix? `while (alive && !st.isEmpty() && a < 0 && st.peek() > 0) { if (st.peek() < -a) st.pop(); else if (st.peek() == -a) st.pop(); else alive = false; }`
+
+</details>
 
 ## 🌒 End of day (filled by the 10 PM check)
 

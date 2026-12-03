@@ -1,10 +1,10 @@
 # 📈 Progress
 
-Last updated: Thu 3 Dec 2026 (Day 42, morning session)
+Last updated: Thu 3 Dec 2026 (Day 42, evening review)
 
 ## 🧩 DSA
 
-**Verified: 11 of 45–50** by mid-Jan 2027 (3 Dec morning, fresh clone at `a0143ef`: `mvn test` 807/807 green; `-Popen` 113 run / 101 red = TopK 0/27, Asteroid redo 0/28, LargestRect redo 0/36, Buggy07 12/22; banking ITs not run (no Docker); no student commits since `a7ba6d5`, 27 Nov) · details per problem in [PROBLEMS.md](PROBLEMS.md)
+**Verified: 11 of 45–50** by mid-Jan 2027 (3 Dec evening, fresh clone at `c9491f3`: `mvn test` 807/807 green; `-Popen` 113 run / 101 red = TopK 0/27, Asteroid redo 0/28, LargestRect redo 0/36, Buggy07 12/22; banking `-DskipITs verify` green, ITs not run (no Docker); no student commits since `a7ba6d5`, 27 Nov) · details per problem in [PROBLEMS.md](PROBLEMS.md)
 
 | Problem | Pattern | Status | Tests | Solved | Notes |
 |---|---|---|---|---|---|
@@ -20,9 +20,9 @@ Last updated: Thu 3 Dec 2026 (Day 42, morning session)
 | ValidAnagram | Arrays & Hashing | ✅ | 18/18 | 19 Nov | sums ❌ → fixed |
 | TwoSum | Arrays & Hashing | ✅ | 19/19 | 23 Nov | skeleton 🔶 |
 | GroupAnagrams | Arrays & Hashing | ✅ | 22/22 | 27 Nov | day 4, full skeleton 🔶; a-z IAE guard `a7ba6d5` |
-| TopKFrequentElements | Arrays & Hashing | ⬜ | 0/27 | | assigned 30 Nov (A&H 5 of 9); not started → day 4 on 3 Dec: full skeleton, 2 condition blanks |
+| TopKFrequentElements | Arrays & Hashing | ⬜ | 0/27 | | assigned 30 Nov (A&H 5 of 9); day 4 on 3 Dec (full skeleton, 2 blanks): still 0/27 at the evening review |
 
-**Open now:** TopKFrequentElements 0/27 (day 4: pseudocode, then 2 blanks; blocks the next problem; ceiling now ~43 by 15 Jan) · Asteroid 0/28 and LargestRect 0/36 cold redos due Thu 3 Dec · [day42.md](tasks/day42.md)
+**Open now:** TopKFrequentElements 0/27 (pseudocode, then 2 blanks; blocks the next problem; ceiling now ~42 by 15 Jan) · Asteroid 0/28 and LargestRect 0/36 cold redos moved to Fri 4 Dec · [day42.md](tasks/day42.md#-evening-filled-by-the-evening-review)
 
 **Weak spots**
 - 🔴 Cold recall: redos copied (ScoreOf, RemoveK 16 Nov; CarFleet 27 Nov) or skipped (Asteroid, due since 1 Nov) · pack in [day38.md item 1](tasks/day38.md#1--cold-recall-pack-carried-weekend-review-15-min)
@@ -40,9 +40,9 @@ Last updated: Thu 3 Dec 2026 (Day 42, morning session)
 | Day04 | largest rectangle | ✅ 36/36 | 7 | 5 Nov |
 | Day05 | decode string | ✅ 25/25 | 7 | 19 Nov |
 | Day06 | first unique code | ✅ 20/20 | 8 | 27 Nov; last loop bound was `26`; Q10 🔶 |
-| Buggy07 | SMS from a character pool (Ransom Note shape) | ⬜ 12/22 | | Tue 1 Dec round, Arrays & Hashing; untouched → Thu 3 Dec buggy slot |
+| Buggy07 | SMS from a character pool (Ransom Note shape) | ⬜ 12/22 | | Tue 1 Dec round, Arrays & Hashing; untouched (still 12/22 on 3 Dec evening) → Fri 4 Dec slot before `Buggy08` |
 
-**Open now:** `Buggy07SmsFromPool` 12/22 (Thu slot; Friday's round waits for it) · Day06 + Two Sum write-ups in 📌 Pending of [day42.md](tasks/day42.md)
+**Open now:** `Buggy07SmsFromPool` 12/22 (still untouched 3 Dec; Friday's round waits for it) · Day06 + Two Sum write-ups in 📌 Pending of [day42.md](tasks/day42.md)
 
 **Weak spots**
 - Loop index vs string position (Day06 code fixed 27 Nov; Q10 still 🔶 at 9:34 PM: said AIOOBE, it is `StringIndexOutOfBoundsException`; missed the silent wrong answer on 30 chars) · logged in [mistakes/dsa.md](revision/mistakes/dsa.md)
@@ -56,7 +56,7 @@ Run `mvn -f banking-app/pom.xml verify` (Docker running)
 | Module | Goal | Status | Tests | Notes |
 |---|---|---|---|---|
 | 0 Setup | Docker Postgres 5433, Flyway V1, 2 DB roles | ✅ | 1/1 | `BankingApplicationIT` |
-| 1 AuthN / AuthZ | login → JWT; 401 / 403 / 200 | 🟡 | 0/2 | 8 tasks; 1.1 day 10 (step 1: 1a decisions as A/B choices + 1b `auth.users` + index): Q4–Q7 ✅ 27 Nov, no V2 / `AuthSchemaIT` code yet; ITs not run (no Docker on review box) |
+| 1 AuthN / AuthZ | login → JWT; 401 / 403 / 200 | 🟡 | 0/2 | 8 tasks; 1.1 day 10 (step 1: 1a decisions as A/B choices + 1b `auth.users` + index): Q4–Q7 ✅ 27 Nov, no V2 / `AuthSchemaIT` code yet (3 Dec evening: unchanged); ITs not run (no Docker on review box) |
 | 2 Customer | JPA entities, validation, KYC maker-checker | ⬜ | | |
 | 3 Account | `NUMERIC` money, owner checks, `@Version`, paging | ⬜ | | |
 | 4 Beneficiary | uniqueness, soft delete, `Clock` | ⬜ | | |
@@ -83,24 +83,24 @@ Next due (cold, max 2 a day) · full calendar: [redo-schedule.md](revision/redo-
 
 | Date | Redo 1 | Redo 2 |
 |---|---|---|
-| Thu 3 Dec | AsteroidCollision (+1, ⏰ due 1 Nov) 0/28, cold in `AsteroidCollisionRedoNov17` | Day04LargestRectangle (+1) 0/36, cold in `Day04LargestRectangleRedoNov28` |
-| Fri 4 Dec | Day01ArrayStack (+7) | Day00BuggyExample (+1) |
-| Sat 5 Dec | Day02RpnEvaluator (+3) | DailyTemperatures (+1) |
-| Sun 6 Dec | ValidParentheses (+3) | MinStack (+3) |
+| Fri 4 Dec | AsteroidCollision (+1, ⏰ due 1 Nov) 0/28, cold in `AsteroidCollisionRedoNov17` | Day04LargestRectangle (+1) 0/36, cold in `Day04LargestRectangleRedoNov28` |
+| Sat 5 Dec | Day01ArrayStack (+7) | Day00BuggyExample (+1) |
+| Sun 6 Dec | Day02RpnEvaluator (+3) | DailyTemperatures (+1) |
+| Mon 7 Dec | ValidParentheses (+3) | MinStack (+3) |
 
-Wed 2 pair missed (not failed) → moved to Thu 3 Dec at the evening review, every later row one day later; last graduation Sat 6 Feb 2027 if every redo is clean.
+Thu 3 pair missed (not failed) → moved to Fri 4 Dec at the evening review, every later row one day later; last graduation Sun 7 Feb 2027 if every redo is clean.
 
 ## 📈 Scores (last 7 days)
 
 | Date | DSA | Buggy | Banking |
 |---|---|---|---|
-| Thu 26 Nov | — | — | — |
 | Fri 27 Nov | 8 | 8 | — |
 | Sat 28 Nov | — | — | — |
 | Sun 29 Nov | — | — | — |
 | Mon 30 Nov | — | — | — |
 | Tue 1 Dec | — | — | — |
 | Wed 2 Dec | — | — | — |
+| Thu 3 Dec | — | — | — |
 
 ## 📦 History
 
