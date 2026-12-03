@@ -448,7 +448,8 @@ for (int a : asteroids) {
 
 | Time (IST) | What changed | Result |
 |---|---|---|
-| | | |
+| 10:00 PM | No student commits or chat answers after the 8 PM review (tip `a6378b4`). Nothing to test; scores stay — — —; redo queue NOT shifted again (already moved to Fri 4 Dec at 8 PM). | No change · open: TopK 0/27, Buggy07 12/22, Asteroid redo 0/28, LargestRect redo 0/36, Task 1.1 🟡 |
+| — | **Tomorrow's first task (Fri 4 Dec):** Top K: 3–5 lines of plain-English pseudocode, then fill the 2 skeleton blanks (A, B) and push (even red). | ⬜ |
 
 <details><summary>🧹 Coach notes (state, housekeeping)</summary>
 
