@@ -1,6 +1,6 @@
 # 📈 Progress
 
-Last updated: Sat 5 Dec 2026 (Day 43, evening review)
+Last updated: Sat 5 Dec 2026 (Day 43, 10 PM check)
 
 ## 🧩 DSA
 
@@ -22,7 +22,7 @@ Last updated: Sat 5 Dec 2026 (Day 43, evening review)
 | GroupAnagrams | Arrays & Hashing | ✅ | 22/22 | 27 Nov | day 4, full skeleton 🔶; a-z IAE guard `a7ba6d5` |
 | TopKFrequentElements | Arrays & Hashing | ⬜ | 0/27 | | assigned 30 Nov (A&H 5 of 9); 5 Dec (Sat): full skeleton, 2 blanks as A/B/C choices; still 0/27 |
 
-**Open now:** 1. TopKFrequentElements 0/27 (pick the 2 choices, push; first tomorrow, 20 min; blocks the next problem; ceiling ~41 by 15 Jan) · 2. Asteroid 0/28 and LargestRect 0/36 cold redos, overdue (missed 5 Dec, not graded) · [day43.md](tasks/day43.md#-evening-filled-by-the-evening-review)
+**Open now:** 1. TopKFrequentElements 0/27 (pick the 2 choices, push; first tomorrow, 20 min; blocks the next problem; ceiling ~41 by 15 Jan) · 2. Asteroid 0/28 and LargestRect 0/36 cold redos, overdue (missed 5 Dec, not failed → Sun 6 Dec) · [day43.md](tasks/day43.md#-evening-filled-by-the-evening-review)
 
 **Weak spots**
 - 🔴 Cold recall: redos copied (ScoreOf, RemoveK 16 Nov; CarFleet 27 Nov) or skipped (Asteroid, due since 1 Nov) · pack in [day38.md item 1](archive/tasks/day38.md#1--cold-recall-pack-carried-weekend-review-15-min)
@@ -83,12 +83,12 @@ Next due (cold, max 2 a day) · full calendar: [redo-schedule.md](revision/redo-
 
 | Date | Redo 1 | Redo 2 |
 |---|---|---|
-| Sat 5 Dec | AsteroidCollision (+1, ⏰ due 1 Nov) 0/28, cold in `AsteroidCollisionRedoNov17` | Day04LargestRectangle (+1) 0/36, cold in `Day04LargestRectangleRedoNov28` |
-| Sun 6 Dec | Day01ArrayStack (+7) | Day00BuggyExample (+1) |
-| Mon 7 Dec | Day02RpnEvaluator (+3) | DailyTemperatures (+1) |
-| Tue 8 Dec | ValidParentheses (+3) | MinStack (+3) |
+| Sun 6 Dec | AsteroidCollision (+1, ⏰ due 1 Nov) 0/28, cold in `AsteroidCollisionRedoNov17` | Day04LargestRectangle (+1) 0/36, cold in `Day04LargestRectangleRedoNov28` |
+| Mon 7 Dec | Day01ArrayStack (+7) | Day00BuggyExample (+1) |
+| Tue 8 Dec | Day02RpnEvaluator (+3) | DailyTemperatures (+1) |
+| Wed 9 Dec | ValidParentheses (+3) | MinStack (+3) |
 
-Fri 4 pair missed (not failed) → moved to Sat 5 Dec at the morning session, every later row one day later; last graduation Mon 8 Feb 2027 if every redo is clean.
+Sat 5 pair missed (not failed) → moved to Sun 6 Dec at the 10 PM check, every later row one day later; last graduation Tue 9 Feb 2027 if every redo is clean.
 
 ## 📈 Scores (last 7 days)
 
