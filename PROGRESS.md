@@ -1,10 +1,10 @@
 # 📈 Progress
 
-Last updated: Sat 5 Dec 2026 (Day 43, morning session)
+Last updated: Sat 5 Dec 2026 (Day 43, evening review)
 
 ## 🧩 DSA
 
-**Verified: 11 of 45–50** by mid-Jan 2027 (5 Dec morning, fresh clone at `2cf4556`: `mvn test` 807/807 green; `-Popen` 113 run / 101 red = TopK 0/27, Asteroid redo 0/28, LargestRect redo 0/36, Buggy07 12/22; banking `-DskipITs verify` green, ITs not run (no Docker); no student commits since `a7ba6d5`, 27 Nov) · details per problem in [PROBLEMS.md](PROBLEMS.md)
+**Verified: 11 of 45–50** by mid-Jan 2027 (5 Dec evening, fresh clone at `98d3a7f`: `mvn test` 807/807 green; `-Popen` 113 run / 101 red = TopK 0/27, Asteroid redo 0/28, LargestRect redo 0/36, Buggy07 12/22; banking `-DskipITs verify` green, ITs not run (no Docker); no student commits since `a7ba6d5`, 27 Nov) · details per problem in [PROBLEMS.md](PROBLEMS.md)
 
 | Problem | Pattern | Status | Tests | Solved | Notes |
 |---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Last updated: Sat 5 Dec 2026 (Day 43, morning session)
 | GroupAnagrams | Arrays & Hashing | ✅ | 22/22 | 27 Nov | day 4, full skeleton 🔶; a-z IAE guard `a7ba6d5` |
 | TopKFrequentElements | Arrays & Hashing | ⬜ | 0/27 | | assigned 30 Nov (A&H 5 of 9); 5 Dec (Sat): full skeleton, 2 blanks as A/B/C choices; still 0/27 |
 
-**Open now:** TopKFrequentElements 0/27 (pseudocode, then pick 2 choices; blocks the next problem; ceiling now ~41 by 15 Jan) · Asteroid 0/28 and LargestRect 0/36 cold redos due Sat 5 Dec · [day43.md](tasks/day43.md)
+**Open now:** 1. TopKFrequentElements 0/27 (pick the 2 choices, push; first tomorrow, 20 min; blocks the next problem; ceiling ~41 by 15 Jan) · 2. Asteroid 0/28 and LargestRect 0/36 cold redos, overdue (missed 5 Dec, not graded) · [day43.md](tasks/day43.md#-evening-filled-by-the-evening-review)
 
 **Weak spots**
 - 🔴 Cold recall: redos copied (ScoreOf, RemoveK 16 Nov; CarFleet 27 Nov) or skipped (Asteroid, due since 1 Nov) · pack in [day38.md item 1](archive/tasks/day38.md#1--cold-recall-pack-carried-weekend-review-15-min)
@@ -42,7 +42,7 @@ Last updated: Sat 5 Dec 2026 (Day 43, morning session)
 | Day06 | first unique code | ✅ 20/20 | 8 | 27 Nov; last loop bound was `26`; Q10 🔶 |
 | Buggy07 | SMS from a character pool (Ransom Note shape) | ⬜ 12/22 | | Tue 1 Dec round, Arrays & Hashing; untouched (still 12/22 on 5 Dec) → Sat 5 Dec carry-over; `Buggy08` waits |
 
-**Open now:** `Buggy07SmsFromPool` 12/22 (still untouched 5 Dec; `Buggy08` waits for it) · Day06 + Two Sum write-ups in 📌 Pending of [day43.md](tasks/day43.md)
+**Open now:** `Buggy07SmsFromPool` 12/22 (still untouched 5 Dec evening; `Buggy07` before `Buggy08`) · Day06 + Two Sum write-ups in 📌 Pending of [day43.md](tasks/day43.md)
 
 **Weak spots**
 - Loop index vs string position (Day06 code fixed 27 Nov; Q10 still 🔶 at 9:34 PM: said AIOOBE, it is `StringIndexOutOfBoundsException`; missed the silent wrong answer on 30 chars) · logged in [mistakes/dsa.md](revision/mistakes/dsa.md)
@@ -67,7 +67,7 @@ Run `mvn -f banking-app/pom.xml verify` (Docker running)
 | 9 Statements / Reports | scheduled jobs, batch reads | ⬜ | | |
 | 10 Audit / Compliance | append-only audit, trigger, `REVOKE` | ⬜ | | |
 
-**Open now:** Task 1.1 V2 auth tables + `AuthSchemaIT` (0/2), nothing pushed yet: step 1 next (1a A/B decisions, 1b `auth.users` + index), then test 2, then steps 3-4 · [day43.md](tasks/day43.md)
+**Open now:** Task 1.1 V2 auth tables + `AuthSchemaIT` (0/2), nothing pushed (5 Dec evening): step 1a choices tomorrow after Top K (1a A/B decisions, 1b `auth.users` + index), then test 2, then steps 3-4 · [day43.md](tasks/day43.md)
 
 **Weak spots** (from Spring history)
 - HTTP semantics: status codes, idempotency, PUT vs PATCH
@@ -94,13 +94,13 @@ Fri 4 pair missed (not failed) → moved to Sat 5 Dec at the morning session, ev
 
 | Date | DSA | Buggy | Banking |
 |---|---|---|---|
-| Sat 28 Nov | — | — | — |
 | Sun 29 Nov | — | — | — |
 | Mon 30 Nov | — | — | — |
 | Tue 1 Dec | — | — | — |
 | Wed 2 Dec | — | — | — |
 | Thu 3 Dec | — | — | — |
 | Fri 4 Dec | — | — | — |
+| Sat 5 Dec | — | — | — |
 
 ## 📦 History
 

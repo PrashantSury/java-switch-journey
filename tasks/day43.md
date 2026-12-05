@@ -418,13 +418,23 @@ for (int a : asteroids) {
 
 | Track | Score /10 | Evidence |
 |---|---|---|
-| 🧩 DSA | | |
-| 🏦 Banking | | |
-| 🐞 Buggy | | |
+| 🧩 DSA | — (unscored) | No pushed work or chat answers: today only Lumi's commits (`8aa45fd`, `db4e78a` ~6:15 AM; `98d3a7f` weekly review ~2:13 PM IST). Fresh clone: `TopKFrequentElementsTest` 0/27 (stub) · status ⬜ Pending |
+| 🏦 Banking | — (unscored) | No pushed work or chat answers: still only `V1`, `AuthSchemaIT` 0/2 stubs; `-DskipITs verify` ✅, **integration tests not run** (no Docker) · Task 1.1 ⬜ Pending (step 1a + 1b) |
+| 🐞 Buggy | — (unscored) | No pushed work or chat answers: `Buggy07SmsFromPool` untouched, 12/22 as shipped (10 failing) · ⬜ Pending |
 
 | Tonight (in order) | Tomorrow |
 |---|---|
-| 1. ... | ... |
+| 1. 🧩 Top K: pick letters A + B from the choices, run `mvn test -Dtest=TopKFrequentElementsTest`, push even if red (20 min) · 2. 🏦 Task 1.1 step 1a: the A/B choices with one "because" each (chat is fine) · optional: 🐞 `Buggy07`, 🔁 Asteroid / LargestRect cold (overdue) | Sun 6 Dec: **Top K first (20 min)**, then 🏦 Task 1.1 step 1a choices. Nothing new until Top K is ✅; `Buggy07` (12/22) and the overdue Asteroid (0/28) + LargestRect (0/36) redos stay Pending behind them |
+
+<details><summary>📋 Review details (5 Dec, ~8 PM IST)</summary>
+
+- **Today's commits (IST):** `8aa45fd`, `db4e78a` (~6:15 AM, Day 43 morning session) and `98d3a7f` (~2:13 PM, weekly review), all Lumi. Last student code `a7ba6d5` (27 Nov 9:33 PM). No chat answers. 9th quiet day (27 Nov was the last student work).
+- **Fresh clone at `98d3a7f`, JDK 21.0.13:** `mvn test` ✅ **807 run, 0 failures, 0 errors** (green, no break). `mvn test -Popen` ❌ 113 run / 101 red = `TopKFrequentElementsTest` 0/27 · `AsteroidCollisionRedoNov17Test` 0/28 · `Day04LargestRectangleRedoNov28Test` 0/36 · `Buggy07SmsFromPoolTest` 12/22 (same as this morning). Nothing passed → `open-stubs.txt`, PROBLEMS.md unchanged.
+- **Banking:** no Docker → `mvn -f banking-app/pom.xml -DskipITs verify` ✅ BUILD SUCCESS (0 unit tests; ITs skipped); **integration tests not run**. TASKS.md unchanged (1.1 🟡).
+- **Topics:** ⬜ Pending: Top K (0/27), Buggy07 (12/22), Task 1.1 (0/2), Asteroid (⏰ due 1 Nov) + LargestRect (due 6 Nov) cold redos, overdue. ⛔ `Buggy08` waits for `Buggy07`.
+- **Redos:** none attempted → none graded, no gap changed; `redo-schedule.md` dates left as they are (the next session reschedules). No new material, no cosmetic fixes, no mistakes logged (nothing graded). Count stays **11 of 45-50**.
+
+</details>
 
 ## 🌒 End of day (filled by the 10 PM check)
 
