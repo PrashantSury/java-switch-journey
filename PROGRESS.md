@@ -104,6 +104,7 @@ Fri 4 pair missed (not failed) → moved to Sat 5 Dec at the morning session, ev
 
 ## 📦 History
 
+- [Weekly review · 29 Nov – 5 Dec 2026](archive/progress-2026-12.md#-weekly-review--29-nov--5-dec-2026): 0 new verified (11 of 45–50), 8 quiet days, restart plan
 - [progress-2026-12.md](archive/progress-2026-12.md): December scores and logs
 - [progress-2026-11.md](archive/progress-2026-11.md): scores, logs, weekly reviews, old detailed PROGRESS
 - Old day plans: [archive/tasks/](archive/tasks/) · mistakes: [mistake-log.md](revision/mistake-log.md)

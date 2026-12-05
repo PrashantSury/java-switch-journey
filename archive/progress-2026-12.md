@@ -15,6 +15,58 @@
 | Thu 3 Dec (🌙 ~8 PM) | — | — | — | No student commits (only Lumi morning `0b0cd7d`, `a9e6a96`, `c9491f3`, ~6:18 AM IST; last student code `a7ba6d5`, 27 Nov), no chat answers on record; all dimensions skipped. Fresh clone `c9491f3`, JDK 21.0.13: `mvn test` 807/807 green; `-Popen` 113 / 101 red (TopK 0/27, Asteroid redo 0/28, LargestRect redo 0/36, Buggy07 12/22); banking `-DskipITs verify` ✅, integration tests not run (no Docker) |
 | Fri 4 Dec | — | — | — | Recorded at the 5 Dec morning session: no student commits on 4 Dec (remote tip `2cf4556`, Day 42 10 PM check; last student code `a7ba6d5`, 27 Nov), no chat answers; Friday's morning and evening pushes never landed (approval timed out), so no review on record; all dimensions skipped |
 
+## 📅 Weekly reviews, December 2026
+
+### 📆 Weekly review · 29 Nov – 5 Dec 2026
+
+> [!NOTE]
+> Written Sat 5 Dec, ~2:15 PM IST, from commits on `main`, PROGRESS.md, PROBLEMS.md, banking-app/TASKS.md, revision/redo-schedule.md, revision/mistakes/dsa.md + spring.md, the day38–day43 Evening / End of day tables, this file, [progress-2026-11.md](progress-2026-11.md) and chat. **Data is thin:** no student commits and no graded chat answers this week, so there is nothing new to score; Sat 28 Nov was quiet too.
+
+#### 📊 Verified items this week vs last week
+
+| | Last week (22–28 Nov) | This week (29 Nov – 5 Dec) |
+|---|---|---|
+| 🧩 DSA verified | 2: `TwoSum` 19/19 (23 Nov), `GroupAnagrams` 22/22 (27 Nov) | 0 (`TopKFrequentElements` 0/27, assigned 30 Nov) |
+| 🐞 Buggy rounds | 1: `Day06FirstUniqueCode` 20/20 (27 Nov) | 0 (`Buggy07SmsFromPool` 12/22 as shipped 1 Dec) |
+| 🏦 Banking tasks | 0 (Task 1.1 Q4–Q7 ✅ in chat 27 Nov, no code) | 0 (Task 1.1 still 0/2, no V2) |
+| Student commits | 4 (`3a620f4` 23 Nov; `663077f`, `6e3e459`, `a7ba6d5` 27 Nov) | 0 (last student code `a7ba6d5`, 27 Nov 9:33 PM IST) |
+| Days with student work | 2 of 7 (23, 27 Nov) | 0 of 7 |
+
+- **Count:** 11 of 45–50 verified. 30 weekdays left from Mon 7 Dec to Fri 15 Jan → ceiling **41** at one problem a weekday; 45 needs ~5.7 a week vs the measured 2.2 a week (29 Nov projection) and 0 this week.
+- **Scores:** 🧩 DSA 6 (23 Nov) → 8 (27 Nov), then unscored 28 Nov – 4 Dec · 🐞 Buggy 8 (27 Nov), then unscored · 🏦 Banking unscored every day since tracking began (24 Nov). The last two real scores were rising; there is no data this week to say whether that held.
+
+#### 🔁 Redo results
+
+| Result | This week | Last week |
+|---|---|---|
+| ✅ clean cold | none | none |
+| 🔶 hint / fix / not cold | none | `CarFleetRedoNov20` 37/37 but a copy of the original (27 Nov) |
+| ⏭️ missed (not failed) | `AsteroidCollision` and `Day04LargestRectangle` missed every day 29 Nov – 4 Dec, moved daily | `AsteroidCollision` (comments went into the original, 27 Nov), plus the Sat 28 pair |
+
+- **Keeps slipping, not resetting:** `AsteroidCollision` due since **1 Nov** (never redone, 0/28), `Day04LargestRectangle` due since 6 Nov (0/36). Not-cold copies: `ScoreOfParentheses`, `RemoveKAdjacentDuplicates` (16 Nov), `CarFleet` (27 Nov) all repeat their gap.
+- Last graduation date slid from Sat 30 Jan 2027 (22 Nov) to **Mon 8 Feb 2027** (5 Dec) from missed pairs alone.
+
+#### 🧠 Recurring conceptual themes (no new entries this week)
+
+- **Frequency counting:** counts, not sums (ValidAnagram, 19 Nov); alphabet index vs string position (Day06, 21 Nov, and Q10, 27 Nov).
+- **Cold recall:** every redo since 16 Nov was copied or skipped; classed 🔴 Weak since 27 Nov.
+- **Solving without the skeleton:** TwoSum and GroupAnagrams both closed on day 4 with the full skeleton; Top K is now on its strongest hint (A/B/C choices) at day 5.
+- **Spring (history, banking weak spots):** adding handlers without checking defaults (2 Nov), path vs query binding (16 Nov), singleton shared state (20 Nov).
+
+#### 🐢 Where he's lagging
+
+- 🔴 REVISION_REQUIRED: none open · ⛔ BLOCKED: none.
+- **Carried work:** Top K open 6 days (rule: never more than 2) and it gates the next problem; `Buggy07` untouched since 1 Dec (`Buggy08` waits); Task 1.1 carried since 24 Nov (0/2); write-ups Q1–Q10 open.
+- **No activity:** 8 straight quiet days (28 Nov – 5 Dec, to 2 PM IST). Chat on 29–30 Nov went to Drill Arena design, not the three tracks.
+- **Records:** Lumi's push approvals expired on 30 Nov, 1 Dec and 4 Dec (×2), so Friday's Day 43 plan never reached the repo.
+- **Gap to plan:** 0 of ~5 planned problems, 0 of 2 buggy rounds, 0 of ~5 banking steps, 0 of 12 redo slots.
+
+#### 🛠️ Improvements for next week
+
+1. **One 20-minute item a day, Top K first.** Plans of ~110 min produced 0 pushes in 8 days. Shrink the daily ask to Top K's two letter choices + push (even red), then one item per day. Time split while restarting: 🧩 20 min → 🏦 15 min → stop; buggy and redos wait until Top K is ✅.
+2. **Redos: one 10-minute pseudocode-only cold attempt of `AsteroidCollision`.** It has been due 35 days and every redo since 16 Nov was copied. A 3–5 line plain-English attempt from a blank file, graded in chat, rebuilds cold recall without the 25-minute barrier.
+3. **Banking: close Task 1.1 step 1a in chat.** Q4–Q7 were ✅ on 27 Nov, so the five A/B picks with a "because" are the closest win; then `auth.users` + index on the weekend, when there's more time.
+
 ## 📝 Log, December 2026
 
 | Date | Week/Day | Done | Notes |
