@@ -406,7 +406,7 @@ for (int a : asteroids) {
 ## 📌 Pending (after today's items)
 
 - Task 1.1 steps 2-4 (test 2, `roles`, `permissions`, join tables, test 1) · 🏦 · 🟡
-- Write-ups carried since Sat: Day06 loop bound (exact exception, 30-char case) + Two Sum `put` with duplicates · 🐞/🧩 · ⬜ (questions in [day39.md item 3](day39.md#3--buggy-slot-open-write-ups-mon-no-round-10-min))
+- Write-ups carried since Sat: Day06 loop bound (exact exception, 30-char case) + Two Sum `put` with duplicates · 🐞/🧩 · ⬜ (questions in [day39.md item 3](../archive/tasks/day39.md#3--buggy-slot-open-write-ups-mon-no-round-10-min))
 - Day 38 Q5 (`AuthSchemaIT` exact `Set` equality) · 🏦 · ⬜ with step 4
 - Frequency-counting pack: `firstRepeated` (15 min) · 🧩 · ⬜ (`int[26]` vs `HashMap` now covered by Q8)
 - CarFleet single-pair follow-up; `ScoreOfParentheses` follow-ups · 🧩 · ⬜

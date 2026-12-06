@@ -413,7 +413,7 @@ for (int a : asteroids) {
 ## 📌 Pending (after today's items)
 
 - Task 1.1 steps 2-4 (test 2, `roles`, `permissions`, join tables, test 1) · 🏦 · 🟡
-- Write-ups carried since Sat: Day06 loop bound (exact exception, 30-char case) + Two Sum `put` with duplicates · 🐞/🧩 · ⬜ (questions in [day39.md item 3](day39.md#3--buggy-slot-open-write-ups-mon-no-round-10-min))
+- Write-ups carried since Sat: Day06 loop bound (exact exception, 30-char case) + Two Sum `put` with duplicates · 🐞/🧩 · ⬜ (questions in [day39.md item 3](../archive/tasks/day39.md#3--buggy-slot-open-write-ups-mon-no-round-10-min))
 - Day 38 Q5 (`AuthSchemaIT` exact `Set` equality) · 🏦 · ⬜ with step 4
 - Frequency-counting pack: `firstRepeated` (15 min) · 🧩 · ⬜ (`int[26]` vs `HashMap` now covered by Q8)
 - CarFleet single-pair follow-up; `ScoreOfParentheses` follow-ups · 🧩 · ⬜
@@ -435,7 +435,7 @@ for (int a : asteroids) {
 - **Today's commits (IST):** `437f048`, `7e186c9`, `f1c017a`, `2e895d3` (all ~6:17 AM, Day 40 morning session by Lumi). Last student code `a7ba6d5` (27 Nov 9:33 PM). No chat answers for Q1-Q10. 4th quiet day (28 Nov-1 Dec).
 - **Fresh clone at `2e895d3`, JDK 21.0.13:** `mvn test` ✅ **807 run, 0 failures** (green, no break). `mvn test -Popen` ❌ 113 run / 101 red = `TopKFrequentElementsTest` 0/27 · `AsteroidCollisionRedoNov17Test` 0/28 · `Day04LargestRectangleRedoNov28Test` 0/36 · `Buggy07SmsFromPoolTest` 12/22 (same as this morning). Nothing passed → `open-stubs.txt`, PROBLEMS.md unchanged.
 - **Banking:** no Docker → `mvn -f banking-app/pom.xml -DskipITs verify` ✅ BUILD SUCCESS; **integration tests not run**. No new code; TASKS.md unchanged (1.1 🟡, day 8).
-- **Topics:** 🟢 Strong: Stack patterns (originals green), anagram key design, Flyway/unique-index concepts (27 Nov). 🟡 Moderate: frequency counting, spec guards, loop index vs string position. 🔴 Weak: cold recall (Asteroid redo due since 1 Nov, 0/28, 5th day missed): pack already in [day39.md evening](day39.md#-evening-filled-by-the-evening-review) and [day38.md item 1](../archive/tasks/day38.md#1--cold-recall-pack-carried-weekend-review-15-min), reuse it. ⬜ Pending: Top K, Buggy07, both redos, Task 1.1 step 1, Q1-Q10, 📌 items. ⛔ Blocked: none.
+- **Topics:** 🟢 Strong: Stack patterns (originals green), anagram key design, Flyway/unique-index concepts (27 Nov). 🟡 Moderate: frequency counting, spec guards, loop index vs string position. 🔴 Weak: cold recall (Asteroid redo due since 1 Nov, 0/28, 5th day missed): pack already in [day39.md evening](../archive/tasks/day39.md#-evening-filled-by-the-evening-review) and [day38.md item 1](../archive/tasks/day38.md#1--cold-recall-pack-carried-weekend-review-15-min), reuse it. ⬜ Pending: Top K, Buggy07, both redos, Task 1.1 step 1, Q1-Q10, 📌 items. ⛔ Blocked: none.
 - **Redos:** none attempted → none graded; no gap changed. No cosmetic fixes, no new mistakes logged (no new work).
 - **Note:** one 25-minute red push tonight (Asteroid or Buggy07) breaks the 4-day gap; that is worth more than finishing everything.
 
