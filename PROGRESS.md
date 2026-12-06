@@ -1,10 +1,10 @@
 # 📈 Progress
 
-Last updated: Sun 6 Dec 2026 (Day 44, morning session)
+Last updated: Sun 6 Dec 2026 (Day 44, evening review)
 
 ## 🧩 DSA
 
-**Verified: 11 of 45–50** by mid-Jan 2027 (5 Dec evening, fresh clone at `98d3a7f`: `mvn test` 807/807 green; `-Popen` 113 run / 101 red = TopK 0/27, Asteroid redo 0/28, LargestRect redo 0/36, Buggy07 12/22; banking `-DskipITs verify` green, ITs not run (no Docker); no student commits since `a7ba6d5`, 27 Nov; none by 6 Dec morning) · details per problem in [PROBLEMS.md](PROBLEMS.md)
+**Verified: 11 of 45–50** by mid-Jan 2027 (6 Dec evening, fresh clone at `c8e6e8e`: `mvn test` 807/807 green; `-Popen` 113 run / 101 red = TopK 0/27, Asteroid redo 0/28, LargestRect redo 0/36, Buggy07 12/22; banking `-DskipITs verify` green, ITs not run (no Docker); no student commits since `a7ba6d5`, 27 Nov) · details per problem in [PROBLEMS.md](PROBLEMS.md)
 
 | Problem | Pattern | Status | Tests | Solved | Notes |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Last updated: Sun 6 Dec 2026 (Day 44, morning session)
 | ValidAnagram | Arrays & Hashing | ✅ | 18/18 | 19 Nov | sums ❌ → fixed |
 | TwoSum | Arrays & Hashing | ✅ | 19/19 | 23 Nov | skeleton 🔶 |
 | GroupAnagrams | Arrays & Hashing | ✅ | 22/22 | 27 Nov | day 4, full skeleton 🔶; a-z IAE guard `a7ba6d5` |
-| TopKFrequentElements | Arrays & Hashing | ⬜ | 0/27 | | assigned 30 Nov (A&H 5 of 9); full skeleton, 2 blanks as A/B/C choices since 5 Dec; still 0/27 (6 Dec: first item of a ~45-min day) |
+| TopKFrequentElements | Arrays & Hashing | ⬜ | 0/27 | | assigned 30 Nov (A&H 5 of 9); full skeleton, 2 blanks as A/B/C choices since 5 Dec; still 0/27 on 6 Dec evening (first item again 7 Dec) |
 
 **Open now:** 1. TopKFrequentElements 0/27 (pick the 2 choices, push; today first, 20 min; blocks the next problem; ceiling ~41 by 15 Jan) · 2. Asteroid cold redo as 10-min pseudocode only today; LargestRect 0/36 optional · [day44.md](tasks/day44.md)
 
@@ -94,13 +94,13 @@ Sat 5 pair missed (not failed) → moved to Sun 6 Dec at the 10 PM check, every 
 
 | Date | DSA | Buggy | Banking |
 |---|---|---|---|
-| Sun 29 Nov | — | — | — |
 | Mon 30 Nov | — | — | — |
 | Tue 1 Dec | — | — | — |
 | Wed 2 Dec | — | — | — |
 | Thu 3 Dec | — | — | — |
 | Fri 4 Dec | — | — | — |
 | Sat 5 Dec | — | — | — |
+| Sun 6 Dec | — | — | — |
 
 ## 📦 History
 

@@ -415,13 +415,23 @@ for (int a : asteroids) {
 
 | Track | Score /10 | Evidence |
 |---|---|---|
-| 🧩 DSA | | |
-| 🏦 Banking | | |
-| 🐞 Buggy | | |
+| 🧩 DSA | — (unscored) | No pushed work or chat answers today: only Lumi's morning commits (~6:11 AM IST). Fresh clone `c8e6e8e`: `TopKFrequentElementsTest` 0/27 (stub) · ⬜ Pending |
+| 🏦 Banking | — (unscored) | No V2 SQL pushed and no step 1a choices in chat; `AuthSchemaIT` 0/2 stubs; `-DskipITs verify` ✅, **integration tests not run** (no Docker) · Task 1.1 🟡 Pending (1a) |
+| 🐞 Buggy | — (unscored) | `Buggy07SmsFromPool` untouched, 12/22 as shipped (10 failing) · ⬜ Pending (optional) |
 
 | Tonight (in order) | Tomorrow |
 |---|---|
-| | |
+| 1. 🧩 Top K: pick A + B from the choices, `mvn test -Dtest=TopKFrequentElementsTest`, push even if red (20 min) · 2. 🏦 Task 1.1 step 1a: 5 letters + one "because" each, in chat (15 min) · 3. 🔁 Asteroid: 3-5 lines of cold pseudocode in the redo stub or chat (10 min) | Mon 7 Dec: same restart plan: Top K first until ✅, then 1a. Nothing new until Top K is ✅; Buggy07 (12/22) and LargestRect redo (0/36) stay optional |
+
+<details><summary>📋 Review details (6 Dec, ~8 PM IST)</summary>
+
+- **Today's commits (IST):** `2150c67`, `9a27ffc`, `797202a`, `c8e6e8e` (~6:11 AM, Day 44 morning session), all Lumi. Last student code `a7ba6d5` (27 Nov 9:33 PM). No chat answers on the three tracks. 10th quiet day.
+- **Fresh clone at `c8e6e8e`, JDK 21.0.13:** `mvn test` ✅ **807 run, 0 failures, 0 errors** (green). `mvn test -Popen` ❌ 113 run / 101 red = TopK 0/27 · Asteroid redo 0/28 · LargestRect redo 0/36 · Buggy07 12/22. Nothing passed → `open-stubs.txt`, PROBLEMS.md unchanged.
+- **Banking:** no Docker → `mvn -f banking-app/pom.xml -DskipITs verify` ✅ BUILD SUCCESS; **integration tests not run**. TASKS.md unchanged (1.1 🟡).
+- **Topics:** ⬜ Pending: Top K, Task 1.1 step 1a, Buggy07, Asteroid + LargestRect cold redos. 🔴 Weak (unchanged): cold recall, pack in [day42.md](day42.md#-evening-filled-by-the-evening-review). ⛔ `Buggy08` waits for `Buggy07`.
+- **Redos:** none attempted → none graded, no gap changed; `redo-schedule.md` dates left for the 10 PM check. No cosmetic fixes, no mistakes logged. Count stays **11 of 45-50**.
+
+</details>
 
 ## 🌒 End of day (filled by the 10 PM check)
 
