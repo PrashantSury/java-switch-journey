@@ -1,6 +1,6 @@
 # 📈 Progress
 
-Last updated: Sun 6 Dec 2026 (Day 44, 10 PM check)
+Last updated: Mon 7 Dec 2026 (Day 45, morning session)
 
 ## 🧩 DSA
 
@@ -20,9 +20,9 @@ Last updated: Sun 6 Dec 2026 (Day 44, 10 PM check)
 | ValidAnagram | Arrays & Hashing | ✅ | 18/18 | 19 Nov | sums ❌ → fixed |
 | TwoSum | Arrays & Hashing | ✅ | 19/19 | 23 Nov | skeleton 🔶 |
 | GroupAnagrams | Arrays & Hashing | ✅ | 22/22 | 27 Nov | day 4, full skeleton 🔶; a-z IAE guard `a7ba6d5` |
-| TopKFrequentElements | Arrays & Hashing | ⬜ | 0/27 | | assigned 30 Nov (A&H 5 of 9); full skeleton, 2 blanks as A/B/C choices since 5 Dec; still 0/27 on 6 Dec evening (first item again 7 Dec) |
+| TopKFrequentElements | Arrays & Hashing | ⬜ | 0/27 | | assigned 30 Nov (A&H 5 of 9); full skeleton, 2 blanks as A/B/C choices since 5 Dec; still 0/27 on 7 Dec morning (first item again, day 45; chat-only letters option added) |
 
-**Open now:** 1. TopKFrequentElements 0/27 (pick the 2 choices, push; first tomorrow, 20 min; blocks the next problem; ceiling ~40 by 15 Jan) · 2. Asteroid 0/28 and LargestRect 0/36 cold redos, overdue (missed 6 Dec, not failed → Mon 7 Dec) · [day44.md](tasks/day44.md#-end-of-day-filled-by-the-10-pm-check)
+**Open now:** 1. TopKFrequentElements 0/27 (pick the 2 choices, push; first tomorrow, 20 min; blocks the next problem; ceiling ~40 by 15 Jan) · 2. Asteroid 0/28 and LargestRect 0/36 cold redos, overdue (missed 6 Dec, not failed → due today, Mon 7 Dec) · [day45.md](tasks/day45.md)
 
 **Weak spots**
 - 🔴 Cold recall: redos copied (ScoreOf, RemoveK 16 Nov; CarFleet 27 Nov) or skipped (Asteroid, due since 1 Nov) · pack in [day38.md item 1](archive/tasks/day38.md#1--cold-recall-pack-carried-weekend-review-15-min)
@@ -40,9 +40,9 @@ Last updated: Sun 6 Dec 2026 (Day 44, 10 PM check)
 | Day04 | largest rectangle | ✅ 36/36 | 7 | 5 Nov |
 | Day05 | decode string | ✅ 25/25 | 7 | 19 Nov |
 | Day06 | first unique code | ✅ 20/20 | 8 | 27 Nov; last loop bound was `26`; Q10 🔶 |
-| Buggy07 | SMS from a character pool (Ransom Note shape) | ⬜ 12/22 | | Tue 1 Dec round, Arrays & Hashing; untouched (12/22) → optional 6 Dec (restart plan); `Buggy08` waits |
+| Buggy07 | SMS from a character pool (Ransom Note shape) | ⬜ 12/22 | | Tue 1 Dec round, Arrays & Hashing; untouched (12/22) → optional 7 Dec (Monday slot, restart plan); `Buggy08` waits |
 
-**Open now:** `Buggy07SmsFromPool` 12/22 (optional 6 Dec; `Buggy07` before `Buggy08`) · Day06 + Two Sum write-ups in 📌 Pending of [day44.md](tasks/day44.md)
+**Open now:** `Buggy07SmsFromPool` 12/22 (optional 7 Dec; `Buggy07` before `Buggy08`) · Day06 + Two Sum write-ups in 📌 Pending of [day45.md](tasks/day45.md)
 
 **Weak spots**
 - Loop index vs string position (Day06 code fixed 27 Nov; Q10 still 🔶 at 9:34 PM: said AIOOBE, it is `StringIndexOutOfBoundsException`; missed the silent wrong answer on 30 chars) · logged in [mistakes/dsa.md](revision/mistakes/dsa.md)
@@ -56,7 +56,7 @@ Run `mvn -f banking-app/pom.xml verify` (Docker running)
 | Module | Goal | Status | Tests | Notes |
 |---|---|---|---|---|
 | 0 Setup | Docker Postgres 5433, Flyway V1, 2 DB roles | ✅ | 1/1 | `BankingApplicationIT` |
-| 1 AuthN / AuthZ | login → JWT; 401 / 403 / 200 | 🟡 | 0/2 | 8 tasks; 1.1 carried (step 1: 1a decisions as A/B choices + 1b `auth.users` + index): Q4–Q7 ✅ 27 Nov, no V2 / `AuthSchemaIT` code yet (6 Dec: step 1a only, chat is fine); ITs not run (no Docker on review box) |
+| 1 AuthN / AuthZ | login → JWT; 401 / 403 / 200 | 🟡 | 0/2 | 8 tasks; 1.1 carried (step 1: 1a decisions as A/B choices + 1b `auth.users` + index): Q4–Q7 ✅ 27 Nov, no V2 / `AuthSchemaIT` code yet (7 Dec: step 1a only, chat is fine); ITs not run (no Docker on review box) |
 | 2 Customer | JPA entities, validation, KYC maker-checker | ⬜ | | |
 | 3 Account | `NUMERIC` money, owner checks, `@Version`, paging | ⬜ | | |
 | 4 Beneficiary | uniqueness, soft delete, `Clock` | ⬜ | | |
@@ -67,7 +67,7 @@ Run `mvn -f banking-app/pom.xml verify` (Docker running)
 | 9 Statements / Reports | scheduled jobs, batch reads | ⬜ | | |
 | 10 Audit / Compliance | append-only audit, trigger, `REVOKE` | ⬜ | | |
 
-**Open now:** Task 1.1 V2 auth tables + `AuthSchemaIT` (0/2), nothing pushed: step 1a choices today after Top K, then 1b `auth.users` + index, test 2, steps 3-4 · [day44.md](tasks/day44.md)
+**Open now:** Task 1.1 V2 auth tables + `AuthSchemaIT` (0/2), nothing pushed: step 1a choices today after Top K, then 1b `auth.users` + index, test 2, steps 3-4 · [day45.md](tasks/day45.md)
 
 **Weak spots** (from Spring history)
 - HTTP semantics: status codes, idempotency, PUT vs PATCH
