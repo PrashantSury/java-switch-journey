@@ -437,7 +437,9 @@ for (int a : asteroids) {
 
 | Time (IST) | What changed | Result |
 |---|---|---|
-| | | |
+| ~10:00 PM | 10 PM check: no student commits after the evening review (tip `de00dd8`), no chat answers; 11th quiet day | Nothing to test or grade; `mvn test` stays 807/807 green (no code change since the evening run); `open-stubs.txt`, PROBLEMS.md, `banking-app/TASKS.md` unchanged · scores stay — (unscored) · no new mistakes, no cosmetic fixes |
+| ~10:00 PM | 🔁 Asteroid (0/28) + LargestRect (0/36) missed again (not failed: no gap changed) | Moved to **Tue 8 Dec**; every later redo slot one day later (Day01 + Day00 → Wed 9 Dec); last graduation Thu 11 Feb 2027 · [redo-schedule.md](../revision/redo-schedule.md) |
+| | **Tomorrow's first task (Tue 8 Dec)** | 🧩 **Top K**: pick letters A + B from the choices (or reply `A = ?, B = ?` in chat), run `mvn test -Dtest=TopKFrequentElementsTest`, push even if red (20 min); then 🏦 Task 1.1 step 1a choices (chat is fine) |
 
 <details><summary>🧹 Coach notes (state, housekeeping)</summary>
 
